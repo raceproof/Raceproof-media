@@ -69,10 +69,11 @@
     "wed-edu-sweat-rate-6.png"
    ],
    "caption": "Find your sweat rate with a bathroom scale. No sensor needed.\n\nWeigh yourself before a run in as little as possible, note everything you drink, then towel off and weigh again. Each pound lost is about 16 oz of sweat (each kilo is about 1 L). Add what you drank and divide by the hours you ran.\n\nDo it in easy and hard sessions, on cool and hot days, because your sweat rate moves with intensity, weather and heat acclimation. Racing somewhere hot? Re-test in race-like heat after 10 or more days of heat work, about 4 to 3 weeks out.\n\nThen drink to a plan, never more than you sweat. Training guidance, not medical advice.\n\nSave this for your next build.\n\nSOURCES: Weigh-in method: Baker 2017, Sports Medicine (the author works at the Gatorade Sports Science Institute, PepsiCo). Heat and sweat: Klous et al. 2020, Journal of Thermal Biology. Overdrinking: Hew-Butler et al. 2015, Clinical Journal of Sport Medicine. Test timing: coaching practice, not studies. Example numbers: Jonathan's own 1.5 hour run.\n\n#raceproof #sweatrate #racefueling #marathontraining #triathlon",
-   "theme": "light",
+   "theme": "slate",
    "flags": [
     "Backup item used: the Wed Nov 4 marathon Reel slot (Los Angeles Marathon) is still Waiting for publish.",
-    "Same topic as the Oct 25 filmed Reel script, which the tracker still shows as Ready to film; uses your 174.4 to 169.4 lb run from that script."
+    "Same topic as the Oct 25 filmed Reel script, which the tracker still shows as Ready to film; uses your 174.4 to 169.4 lb run from that script.",
+    "Nov 27: re-themed to slate and scheduled for Fri Nov 27, 17:00 at Jonathan's request (it had stayed a draft since Nov 4)."
    ],
    "altText": [
     "Education, hydration. Find your sweat rate with a bathroom scale. No sensor needed. Weighing before and after a session is the simplest accurate way to measure it. Baker 2017.",
@@ -85,7 +86,8 @@
    "buffer": {
     "instagram": "6ae5f68bcf3a3112f3a72645",
     "facebook": "6ae5f68bf0984eef33120471"
-   }
+   },
+   "rescheduled": "2026-11-27 17:00 America/Los_Angeles"
   },
   {
    "date": "2026-11-05",
