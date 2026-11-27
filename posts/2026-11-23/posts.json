@@ -118,11 +118,15 @@
    ],
    "theme": "slate",
    "flags": [
-    "No Buffer drafts: raceproof.ai/blog/carbs-per-hour-ultramarathon couldn't be opened from this run (the fetch permission request timed out, as on earlier runs), so the link wasn't checked as the README requires. If it loads, add the IG and FB drafts for Thu Nov 26, 08:00 from this entry.",
+    "Nov 27: link checked and loads the article (H1 matches, page date Nov 24, every carousel number on the page, Podlogar now in Studies cited). Drafts created for Sat Nov 28, 17:00 because the Thu slot had passed.",
     "Every number is from the article (blog/drafts/07-carbs-per-hour-ultramarathon/en.md), following its review.md carousel plan. The live page wasn't compared.",
-    "Article queue: Podlogar 2026 still missing from the live article's Studies cited list (11 of 12), per the Research blog tab.",
     "Thanksgiving: the review file suggested moving the carousel if you'd rather. Kept on Thu Nov 26."
-   ]
+   ],
+   "buffer": {
+    "instagram": "6b09efb8b5cd052fe28f1a43",
+    "facebook": "6b09efb9c02ca0988ab5bbb9"
+   },
+   "buffer_due": "2026-11-28 17:00 America/Los_Angeles (draft; Thu slot had passed)"
   },
   {
    "date": "2026-11-27",
