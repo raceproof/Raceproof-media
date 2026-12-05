@@ -1,0 +1,103 @@
+{
+ "week": "2026-12-07",
+ "posts": [
+  {
+   "date": "2026-12-07",
+   "type": "research-blog",
+   "format": "carousel",
+   "title": "Research blog: How much water should I drink during a marathon? (article 7, in the Mon marathon single-image slot)",
+   "slides": [
+    "mon-blog-water-1.png",
+    "mon-blog-water-2.png",
+    "mon-blog-water-3.png",
+    "mon-blog-water-4.png",
+    "mon-blog-water-5.png",
+    "mon-blog-water-6.png",
+    "mon-blog-water-7.png"
+   ],
+   "caption": "How much water should you drink in a marathon? No study gives one number. The research says drink to thirst, and never more than you sweat.\n\nAt the 2002 Boston Marathon, 13% of 488 runners tested finished with low blood sodium. Gaining weight during the race, finishing over 4:00, drinking more than 101 oz (3 L) and drinking at every mile were all linked to it. The fastest drink far less: elite winners drank an estimated 19 oz (0.55 L) an hour.\n\nLimits: Boston and Western States are observational data from single races, so these are links, not proof. The elite numbers are estimates from 10 men running about 2:06. Don't copy them.\n\nOur take, not a finding of the studies: learn your sweat rate, then plan to replace about 50 to 80% of it, with thirst as your guide. Heart or kidney condition, or medication that affects fluid or sodium? Talk to your doctor first.\n\nWhen to start, counted back from race day:\n\n✅ Sweat rate: measure it now\n✅ Hot race: re-test in race-like heat within the heat window, 6 to 2 weeks out\n\nGeneral guidelines, not a prescription.\n\nFull article: raceproof.ai/blog/how-much-water-marathon (link in bio).\n\nSOURCES: Hew-Butler et al. 2015, Clinical Journal of Sport Medicine. Almond et al. 2005, New England Journal of Medicine. Beis et al. 2012, Clinical Journal of Sport Medicine. Goulet 2011, British Journal of Sports Medicine. Hoffman & Stuempfle 2015, Medicine & Science in Sports & Exercise. McDonald et al. 2026, Medicine & Science in Sports & Exercise. Windows: Raceproof adaptation windows.\n\n#raceproof #marathontraining #sweatrate #marathonrunner #raceprep",
+   "caption_facebook": "How much water should you drink in a marathon? No study gives one number. The research says drink to thirst, and never more than you sweat.\n\nAt the 2002 Boston Marathon, 13% of 488 runners tested finished with low blood sodium. Gaining weight during the race, finishing over 4:00, drinking more than 101 oz (3 L) and drinking at every mile were all linked to it. The fastest drink far less: elite winners drank an estimated 19 oz (0.55 L) an hour.\n\nLimits: Boston and Western States are observational data from single races, so these are links, not proof. The elite numbers are estimates from 10 men running about 2:06. Don't copy them.\n\nOur take, not a finding of the studies: learn your sweat rate, then plan to replace about 50 to 80% of it, with thirst as your guide. Heart or kidney condition, or medication that affects fluid or sodium? Talk to your doctor first.\n\nWhen to start, counted back from race day:\n\n✅ Sweat rate: measure it now\n✅ Hot race: re-test in race-like heat within the heat window, 6 to 2 weeks out\n\nGeneral guidelines, not a prescription.\n\nRead the full article:\nhttps://raceproof.ai/blog/how-much-water-marathon\n\nSOURCES: Hew-Butler et al. 2015, Clinical Journal of Sport Medicine. Almond et al. 2005, New England Journal of Medicine. Beis et al. 2012, Clinical Journal of Sport Medicine. Goulet 2011, British Journal of Sports Medicine. Hoffman & Stuempfle 2015, Medicine & Science in Sports & Exercise. McDonald et al. 2026, Medicine & Science in Sports & Exercise. Windows: Raceproof adaptation windows.\n\n#raceproof #marathontraining #sweatrate #marathonrunner #raceprep",
+   "link": "https://raceproof.ai/blog/how-much-water-marathon",
+   "altText": [
+    "Research blog, hydration. How much water in a marathon? No study gives one number. Drink to thirst, and never more than you sweat. Hew-Butler et al. 2015, consensus of 17 experts. From the Raceproof blog: How much water should I drink during a marathon?",
+    "Boston Marathon 2002: blood taken from 488 runners at the finish. 13% had low blood sodium (hyponatremia). 0.6% had critically low levels. Almond et al. 2005, observational, one race.",
+    "Linked to low sodium at Boston: gaining weight during the race (odds ratio 4.2), finishing over 4:00 vs under 3:30 (odds ratio 7.4), drinking more than 101 oz (3 L), drinking at every mile. Links, not proof.",
+    "The fastest drink less. Elite winners drank about 19 oz (0.55 L) an hour and lost an estimated 8.8% of body weight. Don't copy it. Beis et al. 2012, 10 elite men, 13 city marathons, about 60°F (15.3°C), estimates.",
+    "Does losing 2% slow you down? In cycling time trials, it didn't: +0.06% power after losing about 2.2% of body weight. Drinking to thirst was 5.2% better than drinking less than thirst. Goulet 2011, meta-analysis, 39 people, about 79°F (26.0°C).",
+    "Ultra, Western States 100. Salt didn't prevent it: 6.6% of finishers had low blood sodium, and 93.9% used sodium supplements. The authors point to overdrinking. Hoffman and Stuempfle 2015, observational.",
+    "Our take, not a finding of the studies: learn your sweat rate and replace part of it. Plan for about 50 to 80% of sweat loss, with thirst as your guide. Sweat 34 oz (1 L) an hour? That's 17 to 27 oz (0.5 to 0.8 L). The warning sign: finishing heavier than you started. Talk to your doctor first with a heart or kidney condition. Full article on raceproof.ai."
+   ],
+   "theme": "lime",
+   "flags": [
+    "Mon Dec 7 is a marathon single-image race slot. Its race, TCS London Marathon, is still Waiting for publish (no confirmation in the Dec 7 race picks doc's Published line or in Gmail), so it wasn't built. Every Backup list item has already been used (the last, the 16-week timeline, posted Nov 30), so I used the waiting research blog carousel instead: article 7 (how-much-water-marathon) was confirmed published Dec 2 and never got its carousel because the Dec 3 batch ran before it went live. Content pillars stay different on consecutive days (Sun founder Reel, Mon research blog, Tue pro breakdown, Wed race breakdown). Thursday's slot can take article 8 if it publishes Tue Dec 8.",
+    "No Buffer drafts: raceproof.ai/blog/how-much-water-marathon couldn't be opened from this run (the fetch permission request timed out), so the link wasn't checked as the README requires. If it loads, add the IG and FB drafts for Mon Dec 7, 08:00 from this entry.",
+    "Slide plan follows review.md; every number is from the article. The Hydration sky blue in the review is swapped for asphalt on the Lime theme. Lime was chosen because Tue (slate) and the locked Wed Reel (light) left no other order that keeps neighbours and the post 3 back different; it means Lime on Dec 5 (17:00) and Dec 7.",
+    "Back-to-back hydration topics: Tue's Kona pro post is also about fluid and sodium. Different content pillars, same subject; swap order if you'd rather spread them."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "type": "pro-breakdown",
+   "format": "carousel",
+   "title": "Pro breakdown: Kona 2025 heat, Solveig Løvseth and Jocelyn McCauley (fluid, sodium, carbs)",
+   "slides": [
+    "tue-pro-kona-heat-1.png",
+    "tue-pro-kona-heat-2.png",
+    "tue-pro-kona-heat-3.png",
+    "tue-pro-kona-heat-4.png",
+    "tue-pro-kona-heat-5.png",
+    "tue-pro-kona-heat-6.png",
+    "tue-pro-kona-heat-7.png",
+    "tue-pro-kona-heat-8.png"
+   ],
+   "caption": "Kona 2025, 81°F (27°C) and humid: the winner, Solveig Løvseth, drank about 44 oz (1,292 mL) of fluid an hour. Jocelyn McCauley, 7th, drank about 41 oz (1,223 mL).\n\nBoth took over 1,100 mg of sodium an hour: about 1,121 mg for Løvseth and 1,151 mg for McCauley. Løvseth averaged about 132 g of carbs an hour (about 145 on the bike), McCauley about 106 g, roughly 25 g an hour more than when she placed 10th in 2023. Løvseth's prep included gut training, a lot of heat training and sweat rate testing. McCauley built her plan after swelling and bloating in past hot races.\n\nOur take: these numbers fit their sweat and their guts, not yours. Endurance athletes sweat about 43 oz (1.28 L) an hour on average, give or take 19 oz (0.57 L). At the 2002 Boston Marathon, 13% of runners tested finished with low blood sodium, and gaining weight in the race was linked to it. For carbs, guidelines go up to 90 g/h for races over 2.5 to 3 hours.\n\nTest it yourself: weigh in before and after 3 or more sessions, easy and hard, cool and warm, then drink to that plan and never more than you sweat. Racing somewhere hot? Add one weigh-in in race-like heat after 10 or more days of heat work. Repeated weigh-ins come from coaches; the 3 is our own number, not a study's. Heart or kidney condition? Talk to your doctor first.\n\nLimits: n = 1 each, elite pros, one hot race. Self-reported race intake logged from bottles and products, not a lab measure. Commercial source: Precision Fuel & Hydration sells the products they used, published both case studies and sponsors Løvseth.\n\nHow much do you drink an hour in a hot race?\n\nSave this for your next build.\n\nSOURCES: Precision Fuel & Hydration case studies: Solveig Løvseth and Jocelyn McCauley, IRONMAN World Championship (Oct 11, 2025). Barnes et al. 2019, Journal of Sports Sciences (authors at the Gatorade Sports Science Institute, PepsiCo). Almond et al. 2005, New England Journal of Medicine. ADA, DC and ACSM 2016. Raceproof coach consensus (coaching practice) and adaptation rates (Hydration).\n\n#raceproof #ironman #triathlon #sweatrate #heattraining",
+   "altText": [
+    "Pro breakdown, Kona 2025, heat. Kona's winner drank about 44 oz (1.3 L) an hour and took 132 g of carbs. Solveig Løvseth won, Jocelyn McCauley was 7th. Two race case studies, n = 1 each, published by Precision Fuel & Hydration, which sells the products they used. Self-reported intake.",
+    "The race: IRONMAN World Championship, Kona, Oct 11, 2025. Conditions 81°F (27°C), very hot and humid. Løvseth 1st in 8 h 28 min, fastest bike 4:31:53. McCauley 7th female pro in 8 h 59 min. Intake logged from bottles and products, not a lab measure.",
+    "Finding 1, fluid: both drank more than 41 oz (1.2 L) an hour. Løvseth about 44 oz (1,292 mL) an hour, McCauley about 41 oz (1,223 mL). Totals about 370 oz (10,950 mL) and 372 oz (11,000 mL).",
+    "Finding 2, sodium: over 1,100 mg every hour. McCauley 1,151 mg an hour, Løvseth about 1,121 mg. Løvseth's measured sweat sodium 1,044 mg per liter; McCauley's drinks about 941 mg per liter.",
+    "Finding 3, carbs and prep: 106 to 132 g of carbs an hour. Løvseth about 132 g an hour, about 145 on the bike and 139 on the run. McCauley about 106, about 25 more than in 2023. Løvseth trained her gut, did a lot of heat training and tested her sweat rate. McCauley built her plan after swelling and bloating in past hot races.",
+    "You vs the pro, our take: their numbers fit their sweat. Endurance athletes average 43 oz (1.28 L) of sweat an hour, give or take 19 oz (0.57 L). Boston 2002: 13% of runners tested finished with low blood sodium. Carb guideline for races over 2.5 to 3 hours: up to 90 g an hour.",
+    "Test it yourself: learn your own sweat rate first. Weigh in before and after 3 or more sessions, easy and hard, cool and warm. Racing hot? Add one in race-like heat after 10 or more days of heat work. Drink to a plan, never more than you sweat. Talk to your doctor first with a heart or kidney condition. Raceproof checks: Hydration.",
+    "Sources and credits: Precision Fuel & Hydration case studies for Solveig Løvseth and Jocelyn McCauley, IRONMAN World Championship, Oct 11, 2025. The company sells the products they used and sponsors Løvseth. Barnes et al. 2019, Almond et al. 2005, ADA, DC and ACSM 2016, Raceproof coach consensus. n = 1 each. Save this for your next build."
+   ],
+   "theme": "slate",
+   "flags": [
+    "Recent coverage not checked: the queue says to check for recent posts on these athletes first, and this run couldn't search the web.",
+    "No affiliation line on slide 8 or in the caption (banned by the brief and README), though the Pro breakdowns tab's slide 8 template still asks for one.",
+    "Left off as not verified or not a target: McCauley's sweat sodium, Løvseth's drink concentration (868 vs 844 mg/L), both caffeine figures (Løvseth's 8.5 mg/kg is above the 3 to 6 mg/kg guideline).",
+    "Slide 6 uses Barnes 2019, Almond 2005 and ADA, DC and ACSM 2016 (all tagged Knowledge base in the library) for one line each, never as the subject. The '3 weigh-ins' is Raceproof's own number per the Coach consensus doc and is said as ours.",
+    "Converted: 27°C = 81°F, 1,292 mL = 44 oz, 1,223 mL = 41 oz, 1.28 L = 43 oz, 0.57 L = 19 oz, 10,950 mL = 370 oz, 11,000 mL = 372 oz."
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "date": "2026-12-09",
+   "type": "animated",
+   "title": "Race breakdown: Canyons Endurance Runs by UTMB 100K (Reel)",
+   "file": "wed-race-canyons-100k-reel.mp4",
+   "cover": "wed-race-canyons-100k-reel-cover.png",
+   "source": "wed-race-canyons-100k-reel.html",
+   "caption": "Canyons Endurance Runs by UTMB 100K is on Apr 24, 2027, and its biggest demand is descent. It climbs 12,133 ft (3,698 m) but drops 15,571 ft (4,746 m) over 61.6 mi (99.1 km): about 250 ft down every mile (48 m per km). Quads that never trained for that much downhill are what give out late.\n\nWhen to start, counted back from race day:\n\n✅ Climbing: the whole block, from Jan 2\n✅ Gut: from Jan 30, race-level carbs by Mar 27\n✅ Descent: from Jan 30, biggest weeks Mar 20 to Apr 3, last big downhill session Apr 10 to 14\n✅ Pacing: goal-effort work from Feb 13\n✅ Taper: the final 3 weeks, from Apr 3\n\nGeneral guidelines, not a prescription. Long runs carry the race's descent ratio: an 18.6 mi (30 km) long run has about 4,700 ft (1,440 m) of descent. Build weekly descent by 10% or less, with a lighter week after 3 rises. One peak week near the race total, 15,571 ft (4,746 m), is for advanced or experienced athletes. New to steep downhills? Start with relaxed downhills inside your long runs, and wait before the next session if soreness lasts more than about 3 days. The ramp numbers come from coaches, not studies.\n\nFull breakdown: raceproof.ai/races/canyons-100k (link in bio).\n\nSOURCES: Course numbers: Raceproof race page for Canyons 100K (official 2026 course file). Windows: Raceproof adaptation windows. Descent ratio, ramp and safety: Raceproof adaptation rates (coaching sources Roche and Koop; Byrnes 1985).\n\n#raceproof #canyons100k #ultrarunning #auburnca #downhillrunning",
+   "caption_facebook": "Canyons Endurance Runs by UTMB 100K is on Apr 24, 2027, and its biggest demand is descent. It climbs 12,133 ft (3,698 m) but drops 15,571 ft (4,746 m) over 61.6 mi (99.1 km): about 250 ft down every mile (48 m per km). Quads that never trained for that much downhill are what give out late.\n\nWhen to start, counted back from race day:\n\n✅ Climbing: the whole block, from Jan 2\n✅ Gut: from Jan 30, race-level carbs by Mar 27\n✅ Descent: from Jan 30, biggest weeks Mar 20 to Apr 3, last big downhill session Apr 10 to 14\n✅ Pacing: goal-effort work from Feb 13\n✅ Taper: the final 3 weeks, from Apr 3\n\nGeneral guidelines, not a prescription. Long runs carry the race's descent ratio: an 18.6 mi (30 km) long run has about 4,700 ft (1,440 m) of descent. Build weekly descent by 10% or less, with a lighter week after 3 rises. One peak week near the race total, 15,571 ft (4,746 m), is for advanced or experienced athletes. New to steep downhills? Start with relaxed downhills inside your long runs, and wait before the next session if soreness lasts more than about 3 days. The ramp numbers come from coaches, not studies.\n\nSee the full breakdown:\nhttps://raceproof.ai/races/canyons-100k\n\nSOURCES: Course numbers: Raceproof race page for Canyons 100K (official 2026 course file). Windows: Raceproof adaptation windows. Descent ratio, ramp and safety: Raceproof adaptation rates (coaching sources Roche and Koop; Byrnes 1985).\n\n#raceproof #canyons100k #ultrarunning #auburnca #downhillrunning",
+   "link": "https://raceproof.ai/races/canyons-100k",
+   "altText": "Animated race breakdown of Canyons 100K, Apr 24, 2027, Auburn, California: 61.6 mi (99.1 km), typical high 71°F (21.7°C), 12,133 ft (3,698 m) of gain and 15,571 ft (4,746 m) of loss. When to start: climbing all block from Jan 2, gut from Jan 30, descent from Jan 30 with biggest weeks Mar 20 to Apr 3, pacing from Feb 13, taper from Apr 3. Key pillar descent: about 250 ft down per mile (48 m per km), weekly ramp of 10% or less. Ends on the Raceproof end card.",
+   "theme": "light",
+   "flags": [
+    "No Buffer drafts: raceproof.ai/races/canyons-100k couldn't be opened from this run (fetch permission timed out), so neither the link nor the page's numbers were checked. Numbers come from the queue row (Key numbers and Hook) and races/canyons-100k/route.json; descent ratio, long-run example and ramp are computed from them. If the page loads and matches, add the IG and FB Reel drafts for Wed Dec 9, 08:00.",
+    "Key pillar assumed to be Terrain (descent) from the hook (loss 4,746 m > gain 3,698 m) and the Adaptation rates tab, which names Canyons as a big-descent course; check it against the page's top demand.",
+    "Steep sessions say 'your steepest local grades' rather than a number: the route profile's steepest stretch is about 19% near km 20 (Swinging Bridge), too steep to set as a training grade without your call.",
+    "Template limits: the profile chart's axis (1600 / 100 m) and the ramp bar values come from the locked template code, so the profile axis is metric only and the bars are feet only (metric in the axis label and notes). Heat left out of the timeline: typical high 71°F (21.7°C) is under the 80°F heat threshold.",
+    "Audio suggestion: a steady, building instrumental (around 100 to 110 bpm) that lifts at the descent scene; swap in trending audio in the Instagram app."
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "type": "filmed",
+   "title": "9. Heat training too early is wasted",
+   "theme": "photo",
+   "note": "Filmed by Jonathan from the Reel scripts tab; not in Buffer."
+  }
+ ]
+}
