@@ -107,7 +107,14 @@
     "fri-race-ironman-70-3-peru-es-story-5.png",
     "fri-race-ironman-70-3-peru-es-story-6.png"
    ],
-   "flags": []
+   "flags": [
+    "No Buffer drafts: raceproof.ai/races/ironman-70-3-peru couldn't be opened from this run (fetch permission prompt timed out), so neither the link nor the page was checked.",
+    "Page not read: numbers come from the queue row (hook, key numbers) and races/ironman-70-3-peru/route.json (lap climb km 4.9 to 7.2, about 35 m per lap, 90 km bike, 21.1 km run). Slide 3's pillar ratings (Pacing High; Terrain, Durability, Gut, Hydration, Taper Medium; Heat Low) and headline are my reading, not the page's: replace them with the page's ratings before posting.",
+    "Bike climbing ratio (3.6 m per km = 323 m / 90 km) and the 'climb at race power for the length of the climb' session follow the Adaptation rates Bike climbing row (Kleanthous, tier 2); the ramp has no source, so none is given. Long sessions and the 10 to 14 day 70.3 taper are from the Coach consensus Recommended rule.",
+    "Water 70°F (21.1°C) is under the 76.1°F (24.5°C) age-group wetsuit cutoff, but I didn't state wetsuit status on the slides without the page.",
+    "Spanish Stories (1080 x 1920, not for Buffer): fri-race-ironman-70-3-peru-es-story-1..6.png, imperial first per the units rule. English caption has no Spanish line.",
+    "Converted: 113.1 km = 70.3 mi, 360 m = 1,181 ft, 368 m = 1,207 ft, 323 m = 1,060 ft, 22.8°C = 73°F, 21.1°C = 70°F, 90 km = 56 mi, 30 km = 18.6 mi, 2.2 km = 1.4 mi, 35 m = 115 ft, 3.6 m/km = 19 ft/mi."
+   ]
   },
   {
    "date": "2026-12-12",
@@ -133,7 +140,15 @@
    ],
    "theme": "slate",
    "time": "08:00",
-   "flags": []
+   "flags": [
+    "Slides unchanged from the Oct 28 build (already slate, which fits the grid); re-rendered into this week's folder. Caption updated: SOURCES paragraph and the heat window as a ✅ line.",
+    "Topic clash: Sun Dec 13's filmed Reel (script 9, 'Heat training too early is wasted') is the same idea the next morning, and Tue Dec 8 was Kona heat. Consider swapping one.",
+    "8 to 12x re-acclimation comes from the Adaptation rates tab (Heat row, Daanen 2018); the library row doesn't list it."
+   ],
+   "buffer": {
+    "instagram": "6b196fa8ec9165b74cbbef5e",
+    "facebook": "6b196fa9a3d5994b458d425a"
+   }
   },
   {
    "date": "2026-12-12",
@@ -149,7 +164,13 @@
    ],
    "theme": "light",
    "time": "17:00",
-   "flags": []
+   "flags": [
+    "Light theme (Sat main is slate, so slate wasn't allowed); the seven pillars are asphalt chips. Headline split into eyebrow 'SELF-COACHED' and 'Here's what your plan doesn't check.'"
+   ],
+   "buffer": {
+    "instagram": "6b196f8b5e4dedc7189fd850",
+    "facebook": "6b196fa75e4dedc7189feef3"
+   }
   }
  ],
  "reels": [
@@ -188,7 +209,13 @@
    "theme": "slate",
    "time": "08:00",
    "audio": "Steady, building instrumental (around 120 bpm) that drops out at the wall moment; the Reel reads with sound off.",
-   "flags": []
+   "flags": [
+    "Backup item stand-in: the Thursday research blog slot had no published article waiting (article 8, how-much-heat-slows-marathon, is still 'Draft for review' in the queue) and every Backup list item has been used, so this is the unused Reel idea from article 3 (avoid-hitting-the-wall-marathon, published Nov 4). Blog is behind.",
+    "NEW template for review: templates/reels/pace-wall.html (slate; the closing scene shifts to the light surface so the line reads over the standard end card). 22.2 s with end card.",
+    "No Buffer drafts: raceproof.ai/blog/avoid-hitting-the-wall-marathon couldn't be opened from this run (fetch permission prompt timed out), so the link wasn't checked. If it loads, add IG and FB Reel drafts for Thu Dec 10, 08:00 from this entry.",
+    "The pace lines are an illustration, labeled as such; the numbers (26.6%, 1.5%, mile 18.4 (km 29.6), 28% and 17%, 31.5 and 33.2 min) are from the Dong & Li 2026 and Smyth 2021 library rows.",
+    "Mixes two studies on one chart: the 26.6% / 1.5% are Dong & Li's Boston finishers (wall = over 20% slowdown at the end); the onset at mile 18.4 is Smyth's definition. Both named in the source line."
+   ]
   },
   {
    "date": "2026-12-13",
@@ -198,5 +225,6 @@
    "note": "Filmed by Jonathan from the Reel scripts tab; not in Buffer."
   }
  ],
- "media_commit": "a7fdfcc101ef265a61575e5f9528932116ec4afe"
+ "media_commit": "a7fdfcc101ef265a61575e5f9528932116ec4afe",
+ "media_commit_batch_b": "328dad4d474e9439d0e59cde57fcdb537126edc1"
 }
