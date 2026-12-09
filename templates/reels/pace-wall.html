@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pace wall reel</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<!-- Pace wall Reel (NEW, Dec 9, 2026, for Jonathan's review; built on the adaptation-timeline and fuel-bars structure).
+     Research blog Reel: two runners leave the start, one too fast (heat orange) and one near average pace (Pacing green);
+     a wall band drops at the average onset; the fast line bends down, the steady line holds. Then the numbers and the
+     closing line with the article link. Slate theme by default (the theme picker can switch it: THEME block).
+     Scenes: (A) eyebrow + headline, fully drawn at frame 0, kept through (B) the pace chart in a card;
+     (C) the numbers; (E) the closing line, kept over the standard end card by scripts/add_endcard.py.
+     Change only the DATA and THEME blocks. Specs: 1080 x 1920, 30 fps, text inside y 220 to 1500,
+     ease-out motion of 300 ms or more, never a blank first frame. -->
+<style>
+  :root{--bg:#1F2328;--ink:#F2F0EB;--muted:#A4A9AE;--line:#3A4047;--card:#2A2F35;--hl:#FF8A5B}
+  html,body{margin:0;background:var(--bg)}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:"Inter",sans-serif}
+  .disp{text-wrap:balance;font-family:"Inter Display","Inter",sans-serif;font-weight:800;letter-spacing:-0.02em}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .abs{position:absolute}
+  .scene{position:absolute;inset:0}
+  .eyebrow{font-size:28px;letter-spacing:0.08em;color:var(--hl)}
+  #aEye{left:60px;top:250px}
+  #aHead{left:60px;top:300px;width:960px;font-size:84px;line-height:90px}
+  #bCard{left:60px;top:620px;width:960px;height:780px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-sizing:border-box}
+  #bSrc{left:60px;top:1428px;width:960px;font-size:24px;line-height:32px;color:var(--muted)}
+  #cEye{left:60px;top:250px}
+  #cHead{left:60px;top:300px;width:960px;font-size:96px;line-height:102px}
+  #cRows{left:60px;top:560px;width:960px;display:flex;flex-direction:column}
+  .kv{display:flex;flex-direction:column;gap:6px;padding:28px 0;border-top:2px solid var(--line)}
+  .kv .v{font-size:76px;line-height:80px;font-weight:800;letter-spacing:-0.02em;color:var(--hl);font-family:"Inter Display","Inter",sans-serif}
+  .kv .s{font-size:34px;line-height:44px;color:var(--ink)}
+  #close{left:60px;top:250px;width:960px}
+  #close .t{font-size:72px;line-height:78px}
+  #close .s{font-size:30px;line-height:40px;color:var(--muted);margin-top:18px}
+  #logoStill{left:60px;top:150px;display:none}
+  #logoStill img{width:191px;height:44px;display:block}
+</style>
+</head>
+<body>
+<div id="stage">
+  <span id="logoStill" class="abs"><img id="logoImg" src="../../assets/brand/lockup-on-dark.png" alt="raceproof"></span>
+  <div id="A" class="scene">
+    <div id="aEye" class="abs mono eyebrow"></div>
+    <div id="aHead" class="abs disp"></div>
+  </div>
+  <div id="B" class="scene">
+    <div id="bCard" class="abs"></div>
+    <div id="bSrc" class="abs"></div>
+  </div>
+  <div id="C" class="scene">
+    <div id="cEye" class="abs mono eyebrow"></div>
+    <div id="cHead" class="abs disp"></div>
+    <div id="cRows" class="abs"></div>
+  </div>
+  <div id="E" class="scene">
+    <div id="close" class="abs"><div class="t disp"></div><div class="s mono"></div></div>
+  </div>
+</div>
+<script>
+// ===== DATA (change only this block and THEME) =====
+const DATA = {
+  eyebrow: 'FROM THE RACEPROOF BLOG · PACING',
+  head: 'Start more than 5% too fast, and 26.6% hit the wall.',
+  chartTitle: 'PACE THROUGH THE RACE · ILLUSTRATION',
+  distMax: 26.2, xTicks: [[0, 'START'], [6.2, '6.2 MI (10 KM)'], [26.2, 'FINISH']],
+  wall: { at: 18.4, label: 'AVERAGE WALL ONSET', sub: 'MI 18.4 (KM 29.6)' },
+  fast: { label: '26.6% hit the wall', key: 'STARTED >5% FAST' },
+  even: { label: '1.5%', key: 'STARTED NEAR AVERAGE PACE' },
+  src: 'Wall rates: 78,912 Boston finishers, Dong & Li 2026 (observational). Onset: Smyth 2021. Lines are an illustration, not data.',
+  cEye: 'HOW COMMON IS THE WALL',
+  cHead: 'It costs about half an hour.',
+  rows: [
+    { v: '28% and 17%', s: 'of men and women hit the wall, in over 4 million race records' },
+    { v: '31.5 min', s: 'lost on average by men who hit it (33.2 min for women), vs a recent best' },
+    { v: 'Mile 18.4', s: '(km 29.6) is where it starts on average for men; mile 18.2 (km 29.3) for women' }
+  ],
+  close: 'Know your goal pace. Fuel from the start.',
+  closeSub: 'Full article:<br>raceproof.ai/blog/avoid-hitting-the-wall-marathon'
+};
+const FAST_COLOR = '#FF8A5B';   // heat orange on slate (the problem)
+const EVEN_COLOR = '#2FB58F';   // Pacing green, lightened for slate
+// ===== THEME (slate by default) =====
+const THEME = null;             // e.g. {bg:'#F4F2ED', ink:'#15171A', muted:'#5B5F64', line:'#DDD9D0', card:'#FFFFFF', hl:'#B83C0B'}
+const LOGO = null;              // e.g. '../../assets/brand/lockup.png' for Light
+// ====================================
+
+const q = s => document.querySelector(s);
+if (THEME) Object.entries(THEME).forEach(([k, v]) => document.documentElement.style.setProperty('--' + k, v));
+if (LOGO) q('#logoImg').src = LOGO;
+const css = k => getComputedStyle(document.documentElement).getPropertyValue('--' + k).trim();
+q('#aEye').textContent = DATA.eyebrow; q('#aHead').textContent = DATA.head;
+q('#bSrc').textContent = DATA.src;
+q('#cEye').textContent = DATA.cEye; q('#cHead').textContent = DATA.cHead;
+q('#cRows').innerHTML = DATA.rows.map(r => `<div class="kv"><div class="v">${r.v}</div><div class="s">${r.s}</div></div>`).join('');
+q('#close .t').textContent = DATA.close; q('#close .s').innerHTML = DATA.closeSub;
+
+// chart: x = distance, y = pace (higher = faster)
+const W = 960, H = 780, L = 70, R = 70, TOP = 260, BOT = 130;
+const PW = W - L - R, PH = H - TOP - BOT;
+const X = d => L + PW * d / DATA.distMax;
+const Yp = v => TOP + PH * (1 - v);            // v in 0..1
+const N = 140;
+const evenPts = [], fastPts = [];
+for (let i = 0; i <= N; i++) {
+  const d = DATA.distMax * i / N;
+  evenPts.push([X(d), Yp(0.52 + 0.02 * Math.sin(d / 3))]);
+  let f;
+  if (d < 6.2) f = 0.80 - 0.04 * d / 6.2;
+  else if (d < DATA.wall.at) f = 0.76 - 0.14 * (d - 6.2) / (DATA.wall.at - 6.2);
+  else { const k = Math.min(1, (d - DATA.wall.at) / 2.2); f = 0.62 - 0.44 * (1 - Math.pow(1 - k, 2)); }
+  fastPts.push([X(d), Yp(f)]);
+}
+const pathOf = pts => 'M' + pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' L');
+const muted = css('muted'), line = css('line'), ink = css('ink');
+let h = '';
+h += `<text x="${L}" y="64" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="1.5" fill="${muted}">${DATA.chartTitle}</text>`;
+h += `<text x="${L}" y="${TOP - 18}" font-family="JetBrains Mono, monospace" font-size="20" fill="${muted}">FASTER ↑</text>`;
+h += `<line x1="${L}" x2="${W - R}" y1="${Yp(0)}" y2="${Yp(0)}" stroke="${line}" stroke-width="2"/>`;
+DATA.xTicks.forEach(([d, lab], i) => {
+  const anchor = i === 0 ? 'start' : (i === DATA.xTicks.length - 1 ? 'end' : 'middle');
+  h += `<line x1="${X(d)}" x2="${X(d)}" y1="${Yp(0)}" y2="${Yp(0) + 12}" stroke="${muted}" stroke-width="2"/>`;
+  h += `<text x="${X(d)}" y="${Yp(0) + 44}" text-anchor="${anchor}" font-family="JetBrains Mono, monospace" font-size="20" fill="${muted}">${lab}</text>`;
+});
+h += `<rect x="${X(0)}" y="${TOP - 4}" width="${X(6.2) - X(0)}" height="${PH + 4}" fill="${FAST_COLOR}" opacity="0.08"/>`;
+h += `<g id="wall"><rect x="${X(DATA.wall.at) - 7}" y="${TOP - 4}" width="14" height="${PH + 4}" rx="3" fill="${ink}" opacity="0.85"/>`;
+h += `<text x="${X(DATA.wall.at) - 20}" y="${TOP + 30}" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="20" letter-spacing="1" fill="${ink}">${DATA.wall.label}</text>`;
+h += `<text x="${X(DATA.wall.at) - 20}" y="${TOP + 58}" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="20" fill="${muted}">${DATA.wall.sub}</text></g>`;
+h += `<path id="evenP" d="${pathOf(evenPts)}" fill="none" stroke="${EVEN_COLOR}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+h += `<path id="fastP" d="${pathOf(fastPts)}" fill="none" stroke="${FAST_COLOR}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+h += `<circle id="evenD" r="14" fill="${EVEN_COLOR}"/><circle id="fastD" r="14" fill="${FAST_COLOR}"/>`;
+h += `<g id="lblF"><circle cx="${L + 12}" cy="122" r="12" fill="${FAST_COLOR}"/><text x="${L + 40}" y="136" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="40" fill="${FAST_COLOR}">${DATA.fast.label}</text>`;
+h += `<text x="${W - R}" y="134" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="20" fill="${muted}">${DATA.fast.key}</text></g>`;
+h += `<g id="lblE"><circle cx="${L + 12}" cy="182" r="12" fill="${EVEN_COLOR}"/><text x="${L + 40}" y="196" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="40" fill="${EVEN_COLOR}">${DATA.even.label}</text>`;
+h += `<text x="${W - R}" y="194" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="20" fill="${muted}">${DATA.even.key}</text></g>`;
+const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+svg.setAttribute('width', W); svg.setAttribute('height', H); svg.style.position = 'absolute'; svg.style.left = '0'; svg.style.top = '0';
+svg.innerHTML = h; q('#bCard').appendChild(svg);
+const evenP = q('#evenP'), fastP = q('#fastP'), evenD = q('#evenD'), fastD = q('#fastD');
+const lenE = evenP.getTotalLength(), lenF = fastP.getTotalLength();
+evenP.style.strokeDasharray = lenE; fastP.style.strokeDasharray = lenF;
+
+const clamp = v => Math.max(0, Math.min(1, v));
+const ease = v => 1 - Math.pow(1 - clamp(v), 3);
+const lin = (t, a, d) => clamp((t - a) / d);
+const prog = (t, a, d) => ease((t - a) / d);
+const fadeUp = (el, p, dy = 20) => { el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * dy}px)`; };
+// pace-like travel: point index by distance fraction
+const at = (pts, f) => { const x = f * N, i = Math.min(N - 1, Math.floor(x)), r = x - i; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * r, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * r]; };
+const drawTo = (path, len, pts, f) => { const p = at(pts, f); /* dash to the x of the dot */ let lo = 0, hi = len; for (let k = 0; k < 18; k++) { const m = (lo + hi) / 2; path.getPointAtLength(m).x < p[0] ? lo = m : hi = m; } path.style.strokeDashoffset = len - lo; return p; };
+
+// ---- timing (seconds)
+const T = { bIn: 0.8, run: 1.4, runDur: 5.2, wall: 3.9, lbl: 6.7, src: 7.2, abOut: 10.2, cIn: 10.5, cOut: 15.6, eIn: 15.9 };
+window.DURATION = 17.6;
+const BG0 = css('bg');
+const END = { bg: '#F4F2ED', ink: '#15171A', muted: '#5B5F64' };   // standard end card surface
+
+window.render = function (t) {
+  const abOut = prog(t, T.abOut, 0.35);
+  q('#A').style.opacity = 1 - abOut;
+  const bIn = prog(t, T.bIn, 0.45);
+  q('#B').style.opacity = bIn * (1 - abOut);
+  fadeUp(q('#bCard'), bIn, 30);
+  const f = lin(t, T.run, T.runDur);
+  const pe = drawTo(evenP, lenE, evenPts, f), pf = drawTo(fastP, lenF, fastPts, f);
+  evenD.setAttribute('cx', pe[0]); evenD.setAttribute('cy', pe[1]);
+  fastD.setAttribute('cx', pf[0]); fastD.setAttribute('cy', pf[1]);
+  const w = prog(t, T.wall, 0.5);
+  q('#wall').style.opacity = w; q('#wall').style.transform = `translateY(${(1 - w) * -40}px)`;
+  q('#lblF').style.opacity = prog(t, T.lbl, 0.4);
+  q('#lblE').style.opacity = prog(t, T.lbl + 0.3, 0.4);
+  q('#bSrc').style.opacity = bIn * prog(t, T.src, 0.4);
+  const cIn = prog(t, T.cIn, 0.4), cOut = prog(t, T.cOut, 0.35);
+  q('#C').style.opacity = cIn * (1 - cOut);
+  fadeUp(q('#cEye'), cIn, 14); fadeUp(q('#cHead'), cIn, 24);
+  q('#cRows').querySelectorAll('.kv').forEach((k, i) => fadeUp(k, prog(t, T.cIn + 0.7 + i * 0.9, 0.4), 16));
+  const eIn = prog(t, T.eIn, 0.45);
+  q('#E').style.opacity = eIn; fadeUp(q('#close'), eIn, 20);
+  // the closing scene moves to the light surface so the line reads over the standard (light) end card
+  const mix = (c1, c2, k) => '#' + [0, 2, 4].map(i => Math.round(parseInt(c1.substr(i + 1, 2), 16) * (1 - k) + parseInt(c2.substr(i + 1, 2), 16) * k).toString(16).padStart(2, '0')).join('');
+  const bgNow = mix(BG0, END.bg, eIn);
+  document.body.style.background = bgNow; q('#stage').style.background = bgNow;
+  q('#close .t').style.color = END.ink; q('#close .s').style.color = END.muted;
+};
+const P = new URLSearchParams(location.search);
+if (P.get('still')) q('#logoStill').style.display = 'inline-flex';
+render(parseFloat(P.get('t') || '0'));
+</script>
+</body>
+</html>
