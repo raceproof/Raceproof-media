@@ -1,0 +1,40 @@
+<style>
+.rp-fig{--ink:#15171A;--muted:#5B5F64;--line:#DDD9D0;--card:#FFFFFF;--pc:#1F5FAF;--pc2:#D6E2F1;--heat:#B83C0B;--ref:#A4A9AE;
+ position:relative;margin:32px 0;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:10px;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.rp-fig *{box-sizing:border-box}
+.rp-fig h4{margin:0;font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:20px;line-height:1.25;letter-spacing:-0.01em}
+.rp-fig .rp-sub{margin:4px 0 16px;font-size:14px;color:var(--muted)}
+.rp-fig .rp-row{display:grid;grid-template-columns:minmax(120px,40%) 1fr;gap:10px;align-items:center;margin:10px 0}
+.rp-fig .rp-lab{font-size:14px;font-weight:600;line-height:1.25}
+.rp-fig .rp-lab small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.rp-fig .rp-track{position:relative;height:24px}
+.rp-fig .rp-grid{position:absolute;top:0;bottom:0;border-left:1px solid var(--line)}
+.rp-fig .rp-bar{position:absolute;top:2px;height:20px;border-radius:0 4px 4px 0}
+.rp-fig .rp-val{position:absolute;top:2px;line-height:20px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;color:var(--ink);white-space:nowrap;padding-left:8px}
+.rp-fig .rp-val.rp-left{padding-left:0;padding-right:8px;transform:translateX(-100%);color:#FFFFFF}
+.rp-fig .rp-axis{position:relative;height:18px;margin-left:calc(40% + 10px);border-top:1px solid var(--line);font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;color:var(--muted)}
+.rp-fig .rp-axis span{position:absolute;top:3px;transform:translateX(-50%);white-space:nowrap}
+.rp-fig .rp-axis span:last-child{transform:translateX(-100%)}
+.rp-fig .rp-axl{margin:6px 0 0 calc(40% + 10px);font-size:12px;color:var(--muted)}
+.rp-fig .rp-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rp-fig .rp-cards.rp-c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rp-fig .rp-card{background:var(--pc2);border-radius:10px;padding:14px 16px}
+.rp-fig .rp-card b{display:block;font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-0.02em;color:var(--pc)}
+.rp-fig .rp-card span{display:block;margin-top:4px;font-size:14px;line-height:1.35;color:var(--ink)}
+.rp-fig .rp-card small{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+.rp-fig .rp-wh{position:absolute;top:11px;height:2px;background:var(--ink)}
+.rp-fig .rp-wh:before,.rp-fig .rp-wh:after{content:"";position:absolute;top:-5px;width:2px;height:12px;background:var(--ink)}
+.rp-fig .rp-wh:before{left:0}.rp-fig .rp-wh:after{right:0}
+.rp-fig .rp-refl{position:absolute;top:-4px;bottom:-4px;border-left:2px solid var(--ink)}
+.rp-fig .rp-val{z-index:2}
+.rp-fig .rp-bar,.rp-fig .rp-wh{z-index:1}
+.rp-fig .rp-refl{z-index:0}
+.rp-fig .rp-refl ~ .rp-val:not(.rp-left):not(.rp-in){background:var(--card);padding-right:10px;margin-left:2px}
+.rp-fig .rp-val.rp-in{color:#FFFFFF}
+.rp-fig .rp-card.rp-res{background:var(--pc)}.rp-fig .rp-card.rp-res b,.rp-fig .rp-card.rp-res span,.rp-fig .rp-card.rp-res small{color:#FFFFFF}
+.rp-fig figcaption{margin-top:14px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;line-height:1.5;color:var(--muted)}
+.rp-fig figcaption a{color:var(--muted)}
+.rp-fig .rp-sr{position:absolute;left:0;top:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+@media (max-width:480px){.rp-fig{padding:16px}.rp-fig h4{font-size:18px}.rp-fig .rp-row{grid-template-columns:132px 1fr}.rp-fig .rp-axis,.rp-fig .rp-axl{margin-left:142px}.rp-fig .rp-cards,.rp-fig .rp-cards.rp-c3{grid-template-columns:1fr}.rp-fig .rp-card b{font-size:24px}}
+</style>
+<figure class="rp-fig" aria-label="Los síntomas digestivos bajaron con la práctica"><h4>Los síntomas digestivos bajaron con la práctica</h4><p class="rp-sub">Caída de los síntomas después de entrenar el estómago, en dos ensayos de laboratorio</p><div aria-hidden="true"><div class="rp-row"><div class="rp-lab">Comida con carbohidratos<small>2 semanas, Costa</small></div><div class="rp-track" title="Comida con carbohidratos: 63%"><div class="rp-grid" style="left:0.00%"></div><div class="rp-grid" style="left:14.29%"></div><div class="rp-grid" style="left:28.57%"></div><div class="rp-grid" style="left:42.86%"></div><div class="rp-grid" style="left:57.14%"></div><div class="rp-grid" style="left:71.43%"></div><div class="rp-grid" style="left:85.71%"></div><div class="rp-grid" style="left:100.00%"></div><div class="rp-bar" style="left:0;width:90.00%;background:var(--pc)"></div><div class="rp-val rp-left" style="left:90.00%">63%</div></div></div><div class="rp-row"><div class="rp-lab">Gel-discos de carbohidratos<small>2 semanas, Costa</small></div><div class="rp-track" title="Gel-discos de carbohidratos: 60%"><div class="rp-grid" style="left:0.00%"></div><div class="rp-grid" style="left:14.29%"></div><div class="rp-grid" style="left:28.57%"></div><div class="rp-grid" style="left:42.86%"></div><div class="rp-grid" style="left:57.14%"></div><div class="rp-grid" style="left:71.43%"></div><div class="rp-grid" style="left:85.71%"></div><div class="rp-grid" style="left:100.00%"></div><div class="rp-bar" style="left:0;width:85.71%;background:var(--pc)"></div><div class="rp-val rp-left" style="left:85.71%">60%</div></div></div><div class="rp-row"><div class="rp-lab">Suplemento de carbohidratos<small>7 días, Martinez</small></div><div class="rp-track" title="Suplemento de carbohidratos: 38%"><div class="rp-grid" style="left:0.00%"></div><div class="rp-grid" style="left:14.29%"></div><div class="rp-grid" style="left:28.57%"></div><div class="rp-grid" style="left:42.86%"></div><div class="rp-grid" style="left:57.14%"></div><div class="rp-grid" style="left:71.43%"></div><div class="rp-grid" style="left:85.71%"></div><div class="rp-grid" style="left:100.00%"></div><div class="rp-bar" style="left:0;width:54.29%;background:var(--pc)"></div><div class="rp-val" style="left:54.29%">38%</div></div></div><div class="rp-row"><div class="rp-lab">Suplemento de grasa<small>7 días, Martinez</small></div><div class="rp-track" title="Suplemento de grasa: 27%"><div class="rp-grid" style="left:0.00%"></div><div class="rp-grid" style="left:14.29%"></div><div class="rp-grid" style="left:28.57%"></div><div class="rp-grid" style="left:42.86%"></div><div class="rp-grid" style="left:57.14%"></div><div class="rp-grid" style="left:71.43%"></div><div class="rp-grid" style="left:85.71%"></div><div class="rp-grid" style="left:100.00%"></div><div class="rp-bar" style="left:0;width:38.57%;background:var(--ref)"></div><div class="rp-val" style="left:38.57%">27%</div></div></div><div class="rp-axis"><span style="left:0.00%">0%</span><span style="left:14.29%"></span><span style="left:28.57%">20%</span><span style="left:42.86%"></span><span style="left:57.14%">40%</span><span style="left:71.43%"></span><span style="left:85.71%">60%</span><span style="left:100.00%"></span></div><p class="rp-axl">Porcentaje de caída de los síntomas</p></div><div class="rp-sr"><table><caption>Caída de los síntomas después de entrenar el estómago, en dos ensayos de laboratorio</caption><thead><tr><th>Práctica con</th><th>Duración y estudio</th><th>Caída de los síntomas</th></tr></thead><tbody><tr><td>Comida con carbohidratos</td><td>2 semanas, Costa</td><td>63%</td></tr><tr><td>Gel-discos de carbohidratos</td><td>2 semanas, Costa</td><td>60%</td></tr><tr><td>Suplemento de carbohidratos</td><td>7 días, Martinez</td><td>38%</td></tr><tr><td>Suplemento de grasa</td><td>7 días, Martinez</td><td>27%</td></tr></tbody></table></div><figcaption>Fuentes: <a href="https://doi.org/10.1139/apnm-2016-0453">Costa et al. 2017</a> (25 corredores, síntomas en una carrera de 2 horas) y <a href="https://doi.org/10.1123/ijsnem.2024-0145">Martinez et al. 2025</a> (44 atletas, intensidad total de los síntomas a 87 g/h). Ensayos aleatorizados, leídos de los resúmenes. Midieron los síntomas de distinta forma: compara dentro de cada estudio, no entre estudios.</figcaption></figure>
