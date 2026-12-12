@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dot grid reel</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<!-- Dot grid Reel (NEW, Dec 12, 2026, for Jonathan's review; built on the fuel-bars and adaptation-timeline structure).
+     Research blog Reel: a 10 x 10 grid of dots fills in, a share of them lights up in the pillar color while a big
+     percentage counts up, then two rows scenes and the closing line with the article link. Light theme by default.
+     Scenes: (A) eyebrow + headline, fully drawn at frame 0, kept through (B) the dot grid in a white card;
+     (C) rows scene 1; (D) rows scene 2; (E) the closing line, kept over the standard end card by scripts/add_endcard.py.
+     Change only the DATA and THEME blocks. Specs: 1080 x 1920, 30 fps, text inside y 220 to 1500,
+     ease-out motion of 300 ms or more, never a blank first frame. -->
+<style>
+  :root{--bg:#F4F2ED;--ink:#15171A;--muted:#5B5F64;--line:#DDD9D0;--card:#FFFFFF;--hl:#B83C0B}
+  html,body{margin:0;background:var(--bg)}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:"Inter",sans-serif}
+  .disp{text-wrap:balance;font-family:"Inter Display","Inter",sans-serif;font-weight:800;letter-spacing:-0.02em}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .abs{position:absolute}
+  .scene{position:absolute;inset:0}
+  .eyebrow{font-size:28px;letter-spacing:0.08em;color:var(--hl)}
+  /* A */
+  #aEye{left:60px;top:250px}
+  #aHead{left:60px;top:300px;width:960px;font-size:92px;line-height:98px}
+  /* B */
+  #bCard{left:60px;top:540px;width:960px;height:820px;background:var(--card);border-radius:10px;box-sizing:border-box}
+  #bSrc{left:60px;top:1390px;width:960px;font-size:24px;line-height:32px;color:var(--muted)}
+  /* C */
+  #cEye{left:60px;top:250px}
+  #cHead{left:60px;top:300px;width:960px;font-size:96px;line-height:102px}
+  #cRows,#dRows{left:60px;top:680px;width:960px;display:flex;flex-direction:column}
+  #dEye{left:60px;top:250px}
+  #dHead{left:60px;top:300px;width:960px;font-size:96px;line-height:102px}
+  .kv{display:flex;flex-direction:column;gap:6px;padding:30px 0;border-top:2px solid var(--line)}
+  .kv .v{font-size:76px;line-height:80px;font-weight:800;letter-spacing:-0.02em;color:var(--hl);font-family:"Inter Display","Inter",sans-serif}
+  .kv .s{font-size:36px;line-height:46px;color:var(--ink)}
+  /* E */
+  #close{left:60px;top:250px;width:960px}
+  #close .t{font-size:72px;line-height:78px}
+  #close .s{font-size:30px;line-height:40px;color:var(--muted);margin-top:18px}
+  #logoStill{left:60px;top:150px;display:none;align-items:center}
+  #logoStill img{width:191px;height:44px;display:block}
+</style>
+</head>
+<body>
+<div id="stage">
+  <span id="logoStill" class="abs"><img src="../../assets/brand/lockup.png" alt="raceproof"></span>
+  <div id="A" class="scene">
+    <div id="aEye" class="abs mono eyebrow"></div>
+    <div id="aHead" class="abs disp"></div>
+  </div>
+  <div id="B" class="scene">
+    <div id="bCard" class="abs"></div>
+    <div id="bSrc" class="abs"></div>
+  </div>
+  <div id="C" class="scene">
+    <div id="cEye" class="abs mono eyebrow"></div>
+    <div id="cHead" class="abs disp"></div>
+    <div id="cRows" class="abs"></div>
+  </div>
+  <div id="D" class="scene">
+    <div id="dEye" class="abs mono eyebrow"></div>
+    <div id="dHead" class="abs disp"></div>
+    <div id="dRows" class="abs"></div>
+  </div>
+  <div id="E" class="scene">
+    <div id="close" class="abs"><div class="t disp"></div><div class="s mono"></div></div>
+  </div>
+</div>
+<script>
+// ===== DATA (change only this block and THEME) =====
+const DATA = {
+  eyebrow: 'FROM THE RACEPROOF BLOG · HYDRATION',
+  head: 'Finish lighter, not heavier.',
+  cardEye: 'BOSTON MARATHON 2002 · 488 RUNNERS TESTED',
+  pct: 13, pctSub: 'finished with low blood sodium',
+  src: 'Almond et al. 2005, New England Journal of Medicine. Observational, one race: links, not proof.',
+  cEye: 'LINKED TO LOW BLOOD SODIUM',
+  cHead: 'Drinking more than you sweat.',
+  cRows: [
+    { v: '4.2x', s: 'the odds for runners who gained weight during the race' },
+    { v: '7.4x', s: 'the odds for finishing over 4:00 vs under 3:30' },
+    { v: '101 oz (3 L)', s: 'drinking more than that, or at every mile, was also linked' }
+  ],
+  dEye: 'THE FASTEST DRANK LESS',
+  dHead: 'Elite winners: about 19 oz (0.55 L) an hour.',
+  dRows: [
+    { v: '8.8%', s: 'of body weight lost, an estimate across 10 elite men (Beis et al. 2012)' },
+    { v: "Don't copy it.", s: 'It shows the best runners don’t replace all their sweat.' }
+  ],
+  close: 'Plan for less than you sweat. Drink to thirst.',
+  closeSub: 'Full article:<br>raceproof.ai/blog/how-much-water-marathon'
+};
+const DOT_ON = '#2E9FD8', DOT_OFF = '#E6E2DA';   // Hydration pillar color
+// ===== THEME (light by default) =====
+const THEME = null;            // e.g. {bg:'#1F2328', ink:'#F2F0EB', muted:'#A4A9AE', line:'#3A4047', card:'#2A2F35', hl:'#FF8A5B'}
+// ====================================
+
+const q = s => document.querySelector(s);
+if (THEME) Object.entries(THEME).forEach(([k, v]) => document.documentElement.style.setProperty('--' + k, v));
+q('#aEye').textContent = DATA.eyebrow; q('#aHead').textContent = DATA.head;
+q('#bSrc').textContent = DATA.src;
+const rowsHtml = rows => rows.map(r => `<div class="kv"><div class="v">${r.v}</div><div class="s">${r.s}</div></div>`).join('');
+q('#cEye').textContent = DATA.cEye; q('#cHead').textContent = DATA.cHead; q('#cRows').innerHTML = rowsHtml(DATA.cRows);
+q('#dEye').textContent = DATA.dEye; q('#dHead').textContent = DATA.dHead; q('#dRows').innerHTML = rowsHtml(DATA.dRows);
+q('#close .t').textContent = DATA.close; q('#close .s').innerHTML = DATA.closeSub;
+
+// card: eyebrow, dot grid (left), big number (right)
+const W = 960, H = 820, SVG = 'http://www.w3.org/2000/svg';
+const G0x = 60, G0y = 150, step = 54, r = 20;
+let html = `<text x="60" y="80" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="1.5" fill="#5B5F64">${DATA.cardEye}</text>`;
+for (let i = 0; i < 100; i++) {
+  const row = Math.floor(i / 10), col = i % 10;
+  html += `<circle class="dot" cx="${G0x + r + col * step}" cy="${G0y + r + row * step}" r="${r}" fill="${DOT_OFF}"/>`;
+}
+html += `<text id="pct" x="${W - 60}" y="430" text-anchor="end" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="150" letter-spacing="-4" fill="#B83C0B">0%</text>`;
+html += `<foreignObject x="${W - 360}" y="470" width="300" height="200"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Inter,sans-serif;font-size:32px;line-height:40px;font-weight:600;color:#15171A;text-align:right">${DATA.pctSub}</div></foreignObject>`;
+const svg = document.createElementNS(SVG, 'svg');
+svg.setAttribute('width', W); svg.setAttribute('height', H); svg.style.position = 'absolute'; svg.style.left = '0'; svg.style.top = '0';
+svg.innerHTML = html; q('#bCard').appendChild(svg);
+const dots = [...document.querySelectorAll('.dot')];
+// light the first DATA.pct dots in a scattered but fixed order
+const order = dots.map((d, i) => i).sort((a, b) => ((a * 61 + 17) % 97) - ((b * 61 + 17) % 97));
+const lit = new Set(order.slice(0, DATA.pct));
+
+const clamp = v => Math.max(0, Math.min(1, v));
+const ease = v => 1 - Math.pow(1 - clamp(v), 3);
+const prog = (t, a, d) => ease((t - a) / d);
+const fadeUp = (el, p, dy = 20) => { el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * dy}px)`; };
+const mix = (a, b, p) => { const h = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16)); const A = h(a), B = h(b);
+  return 'rgb(' + A.map((v, i) => Math.round(v + (B[i] - v) * p)).join(',') + ')'; };
+
+// ---- timing (seconds)
+const T = { bIn: 0.9, dots: 1.5, light: 3.4, abOut: 8.6, cIn: 8.9, cOut: 14.3, dIn: 14.6, dOut: 19.4, eIn: 19.7 };
+window.DURATION = 21.6;
+
+window.render = function (t) {
+  const abOut = prog(t, T.abOut, 0.35);
+  q('#A').style.opacity = 1 - abOut;
+  const bIn = prog(t, T.bIn, 0.45);
+  q('#B').style.opacity = bIn * (1 - abOut);
+  fadeUp(q('#bCard'), bIn, 30);
+  dots.forEach((d, i) => {
+    const p = prog(t, T.dots + i * 0.012, 0.3);
+    d.setAttribute('r', r * p);
+    if (lit.has(i)) { const k = order.indexOf(i); d.setAttribute('fill', mix(DOT_OFF, DOT_ON, prog(t, T.light + k * 0.12, 0.3))); }
+    else d.setAttribute('fill', DOT_OFF);
+  });
+  const cnt = prog(t, T.light, 0.12 * DATA.pct + 0.3);
+  q('#pct').textContent = Math.round(DATA.pct * cnt) + '%';
+  q('#pct').style.opacity = prog(t, T.light - 0.2, 0.3);
+  q('#bCard foreignObject').style.opacity = prog(t, T.light + 1.2, 0.4);
+  q('#bSrc').style.opacity = bIn * prog(t, T.light + 2.0, 0.4);
+  const cIn = prog(t, T.cIn, 0.4), cOut = prog(t, T.cOut, 0.35);
+  q('#C').style.opacity = cIn * (1 - cOut);
+  fadeUp(q('#cEye'), cIn, 14); fadeUp(q('#cHead'), cIn, 24);
+  q('#cRows').querySelectorAll('.kv').forEach((k, i) => fadeUp(k, prog(t, T.cIn + 0.7 + i * 0.9, 0.4), 16));
+  const dIn = prog(t, T.dIn, 0.4), dOut = prog(t, T.dOut, 0.35);
+  q('#D').style.opacity = dIn * (1 - dOut);
+  fadeUp(q('#dEye'), dIn, 14); fadeUp(q('#dHead'), dIn, 24);
+  q('#dRows').querySelectorAll('.kv').forEach((k, i) => fadeUp(k, prog(t, T.dIn + 0.8 + i * 1.0, 0.4), 16));
+  const eIn = prog(t, T.eIn, 0.45);
+  q('#E').style.opacity = eIn; fadeUp(q('#close'), eIn, 20);
+};
+const P = new URLSearchParams(location.search);
+if (P.get('still')) q('#logoStill').style.display = 'inline-flex';
+render(parseFloat(P.get('t') || '0'));
+</script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+{
+  "week": "2026-12-14",
+  "posts": [
+    {
+      "date": "2026-12-14",
+      "type": "product",
+      "format": "single",
+      "title": "Triathlon: Your race is 3 sports. Your readiness should be too (stand-in for the triathlon single image race slot)",
+      "slides": [
+        "mon-tri-three-sports-1.png"
+      ],
+      "caption": "Your race is 3 sports. Your readiness should be too.\n\nMost triathlon plans cover the swim, bike and run sessions. Few check the things that decide a 70.3 or full-distance day: bike pacing, running off the bike, fueling over a long day, and heat.\n\nRaceproof adds open water, bike pacing, brick and transition checks on top of its seven pillars, from the training you already log. An example of what it flags: your run pace fades 7% after 4-hour rides. Now you know before race day, while there's time to work on it.\n\nKeep your coach. Keep your plan. Raceproof never writes or changes it. Coming spring 2027.\n\nJoin the waitlist. Link in bio.\n\n#raceproof #triathlon #triathlontraining #ironman #ironman703",
+      "altText": "Triathlon, 70.3 and full distance. Your race is 3 sports. Your readiness should be too. Example, concept preview: Run off the bike, pace fades 7% after 4-hour rides, Building. Triathlon checks, on top of all seven pillars: Open water, Bike pacing, Brick, Transition. Know before race day. Keep your coach and your plan. Coming spring 2027.",
+      "theme": "lime",
+      "flags": [
+        "Stand-in: the Mon Dec 14 triathlon single image slot belongs to IRONMAN Texas, still Waiting for publish (not on the Dec 14 race picks doc's Published line, no email from you). The Backup list is used up, so this is a new triathlon post built only from the brief (post type Triathlon-specific: 'Your race is 3 sports', the four triathlon checks, and the Tom W. 'pace fades 7% after 4-hour rides' row). IRONMAN Texas's window runs to Jan 30, so it can take a later triathlon slot once its page is live.",
+        "The Tom W. row is shown as an example readiness row with a Building pill (the coach dashboard calls him 'Watching'). The triathlon card values on the live site weren't checked, so no other numbers are used.",
+        "Theme Lime: the post before it is Sunday's filmed Reel (photo) and 3 back is Sat Dec 12 heat timing (slate); Light and Lime tied in the last 9, and Lime suits a product post. It is the third Lime in 9 grid posts (Dec 7, Dec 11, Dec 14)."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "type": "research",
+      "format": "carousel",
+      "title": "Research: Durability after 90 minutes of riding, men vs women (Pastorio et al. 2026)",
+      "slides": [
+        "tue-research-durability-1.png",
+        "tue-research-durability-2.png",
+        "tue-research-durability-3.png",
+        "tue-research-durability-4.png",
+        "tue-research-durability-5.png",
+        "tue-research-durability-6.png",
+        "tue-research-durability-7.png"
+      ],
+      "caption": "After 90 minutes of hard riding, men lost 16% of their power at the first threshold. Women lost 6%.\n\nPastorio and colleagues tested 16 trained men and 16 trained women on the bike, fresh and again after 90 minutes at 110% of their first threshold (the gas exchange threshold). Peak oxygen uptake and the power at it fell by a similar amount in both groups, and so did neuromuscular function. The drop at the first threshold was the difference: −16% ± 15% in men vs −6% ± 9% in women (p = 0.049).\n\nLimits: a lab study of cycling only, one 90-minute effort and a modest sample, with a wide spread inside each group. It compares two groups and doesn't test a training method, so it's a link, not proof. A 2025 field study of professional cyclists found the opposite direction, so the question of men vs women isn't settled.\n\nOur take, not a finding of the study: a fresh threshold test can overstate what you hold late in a long race, so judge your fitness in the last hour of long sessions, not the first. Coaches put long sessions every 1 to 2 weeks, with the longest 8 to 4 weeks out (for a 70.3, rides of about 3 to 4.5 hours), and keep each one within about 10% of your longest in the past 30 days. Those lengths and timing come from coaches, not studies.\n\nHow much does your power or pace fade in the last hour of a long session?\n\nSave this for your next build.\n\nSOURCES: Pastorio et al. 2026, Sex Differences in Durability Following Heavy Intensity Cycling Exercise in Trained Athletes, Scandinavian Journal of Medicine & Science in Sports 36(4), doi.org/10.1111/sms.70273. Long-session timing and lengths: Raceproof coach consensus (coaching practice). Session cap: Frandsen 2025, Raceproof adaptation rates.\n\n#raceproof #triathlontraining #triathlon #ironman703 #endurancesports",
+      "altText": [
+        "Research, durability. After 90 minutes of hard riding, men lost 16% of their power at the first threshold. Women lost 6%. Pastorio et al. 2026, Scandinavian Journal of Medicine and Science in Sports: Sex Differences in Durability Following Heavy Intensity Cycling Exercise in Trained Athletes.",
+        "What they found: power at the first threshold after 90 minutes of hard riding, minus 16% for men vs minus 6% for women. Similar drop in peak oxygen uptake and the power at it in both groups. Both lost neuromuscular function, with no difference between men and women.",
+        "The key finding, bar chart of the drop in power at the first threshold, fresh vs after 90 minutes: men (16) minus 16%, women (16) minus 6%. Average drop, minus 16% plus or minus 15% vs minus 6% plus or minus 9%, p = 0.049. A comparison of two groups, not proof of why. The spread within each group was wide.",
+        "The study: 32 trained athletes, 16 men and 16 women. Test: a step test on the bike, fresh and again after the ride. The ride: 90 minutes at 110% of the first threshold. Lab, cycling only. Design: lab comparison of men and women. Modest sample, one 90-minute effort, a link, not proof.",
+        "What the study points to: 1, a fresh threshold test can overstate what you hold late in a long effort, and the gap was bigger in the men here. 2, test durability, not just fresh fitness. 3, not settled: a 2025 field study of professional cyclists found the opposite direction. Summary from the Raceproof research library, not the authors' words.",
+        "Our take, not a finding of the study: judge your fitness in the last hour, not the first. Long sessions every 1 to 2 weeks, the longest 8 to 4 weeks out. For a 70.3, rides of about 3 to 4.5 hours. Example card: Durability, HR drifts after 2:40, Building. Lengths and timing come from coaches, not studies. Keep each long session within about 10% of your longest in the past 30 days. Raceproof checks: Durability.",
+        "Source and thanks: Sex Differences in Durability Following Heavy Intensity Cycling Exercise in Trained Athletes. Pastorio et al., Scandinavian Journal of Medicine and Science in Sports, 36(4), 2026. doi.org/10.1111/sms.70273. Thank you to Pastorio and colleagues for this work. Save this for your next build."
+      ],
+      "theme": "slate",
+      "flags": [
+        "Study pick: Pastorio 2026 is the oldest Ready row that isn't heat (heat ran Dec 8, 12 and 13) or gut (Thursday's planned blog article is gut training, citing Norte and Mauvieux). Research posts queue set to 'Drafted Dec 12, 2026'.",
+        "Disclosures: the library row and queue row don't list funding or conflicts; check the paper before approving. Slide 5 summarizes the library row (takeaway and limits), not the authors' own words (paper not opened).",
+        "VO2peak values (58 and 51 mL/kg/min) left off: they have no imperial form and aren't needed.",
+        "Slide 6 example card ('HR drifts after 2:40') is the brief's hero card. Long-session lengths (70.3 ride 3 to 4.5 h) and timing are from the Coach consensus Durability Recommended rule, said as coaching practice; the 10% session cap is Frandsen 2025 from the Adaptation rates Durability row (no beginner disclaimer on that row).",
+        "Theme Slate: the only theme allowed (Lime on Monday, Light 3 back on Sat Dec 12 second post)."
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "date": "2026-12-16",
+      "type": "animated",
+      "title": "Research blog Reel: Finish lighter, not heavier (article 7 Reel idea, stand-in for the marathon Reel race slot)",
+      "file": "wed-blog-water-reel.mp4",
+      "cover": "wed-blog-water-reel-cover.png",
+      "template": "templates/reels/dot-grid.html (NEW)",
+      "caption": "How much water should you drink in a marathon? No study gives one number. Drink to thirst, and finish lighter, not heavier.\n\nAt the 2002 Boston Marathon, 13% of 488 runners tested finished with low blood sodium. Gaining weight during the race was linked to it (odds ratio 4.2), and so were finishing over 4:00 vs under 3:30, drinking more than 101 oz (3 L) and drinking at every mile. One race, observational: links, not proof.\n\nThe fastest drank less. Elite winners took an estimated 19 oz (0.55 L) an hour and lost an estimated 8.8% of body weight. That's 10 elite men running about 2:06, so don't copy it.\n\nOur take, not a study finding: learn your sweat rate, then plan to replace part of it, not all of it, with thirst as your guide.\n\nWhen to start, counted back from race day:\n\n✅ Hydration: first sweat-rate weigh-ins 16 to 12 weeks out, 3 or more across easy and hard sessions and different temperatures\n✅ Hot race: one weigh-in in race-like heat about 4 to 3 weeks out, after 10 or more days of heat work\n\nGeneral guidelines, not a prescription. The weigh-in count and timing are Raceproof's own, not from a study. Heart or kidney condition, or medication that affects fluid or sodium? Talk to your doctor before you set a drinking plan.\n\nHow do you decide how much to drink in a race?\n\nFull article: raceproof.ai/blog/how-much-water-marathon (link in bio).\n\nSOURCES: Low blood sodium at Boston: Almond et al. 2005, New England Journal of Medicine. Elite drinking: Beis et al. 2012, Clinical Journal of Sport Medicine. Drink to thirst: Hew-Butler et al. 2015, Clinical Journal of Sport Medicine. Weigh-ins: Raceproof coach consensus and adaptation rates.\n\n#raceproof #marathontraining #sweatrate #marathonrunner #raceprep",
+      "caption_facebook": "How much water should you drink in a marathon? No study gives one number. Drink to thirst, and finish lighter, not heavier.\n\nAt the 2002 Boston Marathon, 13% of 488 runners tested finished with low blood sodium. Gaining weight during the race was linked to it (odds ratio 4.2), and so were finishing over 4:00 vs under 3:30, drinking more than 101 oz (3 L) and drinking at every mile. One race, observational: links, not proof.\n\nThe fastest drank less. Elite winners took an estimated 19 oz (0.55 L) an hour and lost an estimated 8.8% of body weight. That's 10 elite men running about 2:06, so don't copy it.\n\nOur take, not a study finding: learn your sweat rate, then plan to replace part of it, not all of it, with thirst as your guide.\n\nWhen to start, counted back from race day:\n\n✅ Hydration: first sweat-rate weigh-ins 16 to 12 weeks out, 3 or more across easy and hard sessions and different temperatures\n✅ Hot race: one weigh-in in race-like heat about 4 to 3 weeks out, after 10 or more days of heat work\n\nGeneral guidelines, not a prescription. The weigh-in count and timing are Raceproof's own, not from a study. Heart or kidney condition, or medication that affects fluid or sodium? Talk to your doctor before you set a drinking plan.\n\nHow do you decide how much to drink in a race?\n\nRead the full article:\nhttps://raceproof.ai/blog/how-much-water-marathon\n\nSOURCES: Low blood sodium at Boston: Almond et al. 2005, New England Journal of Medicine. Elite drinking: Beis et al. 2012, Clinical Journal of Sport Medicine. Drink to thirst: Hew-Butler et al. 2015, Clinical Journal of Sport Medicine. Weigh-ins: Raceproof coach consensus and adaptation rates.\n\n#raceproof #marathontraining #sweatrate #marathonrunner #raceprep",
+      "link": "https://raceproof.ai/blog/how-much-water-marathon",
+      "altText": "Animated Reel, Hydration. Finish lighter, not heavier. A grid of 100 dots: 13 light up as 13% of 488 runners tested at the 2002 Boston Marathon finished with low blood sodium (Almond et al. 2005, observational). Linked to it: gaining weight during the race, 4.2 times the odds; finishing over 4:00 vs under 3:30, 7.4 times the odds; drinking more than 101 oz (3 L) or at every mile. The fastest drank less: elite winners about 19 oz (0.55 L) an hour, an estimated 8.8% of body weight lost across 10 elite men (Beis et al. 2012). Don't copy it. Plan for less than you sweat. Drink to thirst. Full article: raceproof.ai/blog/how-much-water-marathon.",
+      "theme": "light",
+      "audio": "A calm, steady instrumental around 90 to 100 bpm with a soft lift when the 13% lands; swap in trending audio in the Instagram app.",
+      "flags": [
+        "Stand-in: the Wed Dec 16 marathon Reel slot belongs to Zurich Marató de Barcelona, still Waiting for publish (not on the Dec 14 race picks doc's Published line, no email). The Backup list is used up, so this is the approved Reel idea from article 7 (review.md in blog/drafts/08-how-much-water-marathon), a marathon topic for the marathon slot. Barcelona's window closes Dec 20, so there's no marathon slot left for it before then.",
+        "No Buffer drafts: raceproof.ai/blog/how-much-water-marathon couldn't be opened from this run (the fetch permission request timed out, as in earlier runs), so the link wasn't checked as the README requires. If it loads, add IG and FB Reel drafts for Wed Dec 16, 08:00 from this entry.",
+        "NEW template for review: templates/reels/dot-grid.html (light; a 10 x 10 dot grid with a counting percentage, then two rows scenes and the closing line). 26.2 s with the end card.",
+        "Every number is from the article and the Almond 2005 and Beis 2012 library rows. The review's last beat (the adaptation timeline Hydration row) is in the caption's ✅ lines instead of the video. No percent-of-sweat target is given: the article's 50 to 80% and the Adaptation rates' coaching 80 to 100% disagree, so the caption says 'part of it, not all of it'.",
+        "Pillar note: Thursday's research blog carousel (if article 9 publishes Dec 15) follows this research blog Reel, and article 7 already ran as the Dec 7 carousel. Swap in another idea if you'd rather not repeat it."
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "type": "filmed",
+      "title": "10. Strength for late-race legs",
+      "theme": "photo",
+      "flags": [
+        "Filmed by Jonathan from the Reel scripts tab (tracker: Ready to film). Not rendered, not in Buffer."
+      ]
+    }
+  ]
+}
