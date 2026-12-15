@@ -19,7 +19,7 @@ Feed posts on Monday, Wednesday, Friday and Saturday (Monday, Wednesday and Frid
    `python3 scripts/render_reel.py <html> posts/<monday-date> <day>-<slug>-reel <duration> <cover_t>`.
    Animated race Reels go to Buffer as Reel drafts; filmed Reels are posted by Jonathan from the Instagram app with trending audio.
 5. Write `posts/<monday-date>/posts.json` (format below), then commit and push. Use the pushed commit's SHA in every media link.
-6. In Buffer (organization "My organization"), create one **draft** per feed post on each channel, Instagram `6ac9cdde6a5c39ccb66d7655` and Facebook page `6acd1c4f778b240e2fe9d9aa`, with `saveToDraft: true`, `mode: customScheduled` and `dueAt` set to the post's date at 08:00 America/Los_Angeles. Carousels list every slide image in order. Use Instagram type `post` and Facebook type `post`. Give each image alt text. Never publish or schedule directly: Jonathan approves drafts in Buffer.
+6. In Buffer (organization "My organization"), create one **scheduled** post per feed post on each channel, Instagram `6ac9cdde6a5c39ccb66d7655` and Facebook page `6acd1c4f778b240e2fe9d9aa`, scheduled to auto-publish (no `saveToDraft`), `mode: customScheduled` and `dueAt` set to the post's date at 08:00 America/Los_Angeles. Carousels list every slide image in order. Use Instagram type `post` and Facebook type `post`. Give each image alt text. Posts auto-publish at their slot without approval (Jonathan's instruction, Dec 14, 2026). Never use `shareNow`. Any post that fails a check (link not loading or not checked, placeholder, unfixed render issue, unsourced claim, slot already past) goes in as a draft and is flagged.
 
 ## posts.json
 
