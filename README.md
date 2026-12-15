@@ -70,7 +70,7 @@ Brand system only: asphalt `#1F2328`, surface `#F4F2ED`, lime `#C8F03C` for "Rea
 
 Any post about a blog article or a race page points to that exact page, never the homepage.
 - `link` is the full URL: `https://raceproof.ai/blog/<slug>` (slug = the article CSV's `slug`) or `https://raceproof.ai/races/<slug>` (the queue row's Page link). Copy it from the source; never build it from the title.
-- Before drafting, fetch the URL and confirm it loads that article or race (not a 404 or the homepage). If it doesn't, don't create the Buffer drafts: flag it.
+- Before scheduling, confirm the page is live in the site's database through the Lovable connector (project "Raceproof", id 7208f987-7a3e-4f84-8ade-87aaa8da8ff9): `SELECT published FROM posts WHERE slug = '<slug>'` for articles, `SELECT published FROM races WHERE slug = '<slug>'` for race pages. The admin views are raceproof.ai/admin?tab=blog, ?tab=races and ?tab=research (studies table). If the row is missing or unpublished, put the post in Buffer as a draft and flag it.
 - Instagram (`caption`): `Full article: raceproof.ai/blog/<slug> (link in bio).` or `Full breakdown: raceproof.ai/races/<slug> (link in bio).` Caption links aren't clickable on Instagram.
 - Facebook (`caption_facebook`): the same caption with the full clickable URL on its own line: `Read the full article: https://raceproof.ai/blog/<slug>`.
 - Before saving, check that `link` appears in both captions and that the Facebook caption has `https://`.

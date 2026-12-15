@@ -19,7 +19,8 @@
       ],
       "buffer": {
         "instagram": "6b1d638eeb81417f3716ff9f",
-        "facebook": "6b1d63986424bceeb2234f69"
+        "facebook": "6b1d63986424bceeb2234f69",
+        "status": "draft (slot passed before approval)"
       }
     },
     {
@@ -56,7 +57,8 @@
       ],
       "buffer": {
         "instagram": "6b1d63c1e4127730e16aaf10",
-        "facebook": "6b1d63c2f30f22d706d27c6d"
+        "facebook": "6b1d63c2f30f22d706d27c6d",
+        "status": "scheduled"
       }
     }
   ],
@@ -76,11 +78,16 @@
       "audio": "A calm, steady instrumental around 90 to 100 bpm with a soft lift when the 13% lands; swap in trending audio in the Instagram app.",
       "flags": [
         "Stand-in: the Wed Dec 16 marathon Reel slot belongs to Zurich Marató de Barcelona, still Waiting for publish (not on the Dec 14 race picks doc's Published line, no email). The Backup list is used up, so this is the approved Reel idea from article 7 (review.md in blog/drafts/08-how-much-water-marathon), a marathon topic for the marathon slot. Barcelona's window closes Dec 20, so there's no marathon slot left for it before then.",
-        "No Buffer drafts: raceproof.ai/blog/how-much-water-marathon couldn't be opened from this run (the fetch permission request timed out, as in earlier runs), so the link wasn't checked as the README requires. If it loads, add IG and FB Reel drafts for Wed Dec 16, 08:00 from this entry.",
+        "Link verified Dec 14 through the Lovable database (posts.published = true for how-much-water-marathon, published_date 2026-12-01). Scheduled in Buffer as IG and FB Reels for Wed Dec 16, 08:00, cover frame at 7.0 s.",
         "NEW template for review: templates/reels/dot-grid.html (light; a 10 x 10 dot grid with a counting percentage, then two rows scenes and the closing line). 26.2 s with the end card.",
         "Every number is from the article and the Almond 2005 and Beis 2012 library rows. The review's last beat (the adaptation timeline Hydration row) is in the caption's ✅ lines instead of the video. No percent-of-sweat target is given: the article's 50 to 80% and the Adaptation rates' coaching 80 to 100% disagree, so the caption says 'part of it, not all of it'.",
         "Pillar note: Thursday's research blog carousel (if article 9 publishes Dec 15) follows this research blog Reel, and article 7 already ran as the Dec 7 carousel. Swap in another idea if you'd rather not repeat it."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b20df75b81aed2a346221e2",
+        "facebook": "6b20df7fdc6fd2a39f4116b1",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-20",
