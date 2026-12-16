@@ -93,7 +93,13 @@
         "Every number is from the article (blog/drafts/10-how-to-train-your-gut/en.md) and matches the Costa 2017, Miall 2018, Martinez 2025, Mauvieux 2026 and Stuempfle & Hoffman 2015 Research library rows; follows the review.md carousel plan.",
         "Link checked through the Lovable database Dec 16: posts.how-to-train-your-gut published = true (published_date 2026-12-15).",
         "The 90 g/h ceiling line in the caption is the proposed rule from the coach consensus doc, labeled as proposed and untested in age-groupers, as in the article."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b22a841598dfdcebbec89c0",
+        "facebook": "6b22a8426ec9b5e19db1f345",
+        "status": "scheduled, auto-publish 08:00 PT",
+        "media_sha": "b863cf2d7ddf9a35ea781af00f8a3b8a32ecbf85"
+      }
     },
     {
       "date": "2026-12-18",
@@ -126,7 +132,13 @@
         "All numbers from the races row (distance_km 106, gain_m 5600, loss_m 4400, temp_high_c 20.5, key_sections_en, demand_notes_en windows, terrain ratings) and the queue row. Converted: 5,600 m = 18,373 ft, 4,400 m = 14,436 ft, 3,970 m = 13,025 ft, 1,680 m = 5,512 ft, 1,100 m = 3,609 ft, 1,280 m = 4,199 ft, 200 m = 656 ft, 20.5°C = 69°F, km 31.8 = mi 19.8, km 62.2 = mi 38.6. Climbing ratio 5,600 m / 106 km = 52.8 m per km (279 ft per mile).",
         "Climbing target and ramp from the Adaptation rates tab (Terrain, climbing, trail and ultra; tier 2 and 3, low confidence), labeled as coaches' guidance with its advanced-target disclaimer.",
         "The race page's FAQ still has a 'Raceproof isn't affiliated with Penyagolosa Trails' answer; nothing of it is used in the post."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b22a843598dfdcebbec8abc",
+        "facebook": "6b22a844744d71b5eb8766fe",
+        "status": "scheduled, auto-publish 08:00 PT",
+        "media_sha": "b863cf2d7ddf9a35ea781af00f8a3b8a32ecbf85"
+      }
     },
     {
       "date": "2026-12-19",
@@ -143,7 +155,13 @@
       "theme": "slate",
       "flags": [
         "Numbers from the brief's adaptation windows table and the Adaptation rates tab's 'How long adaptations last' rows (Daanen 2018 heat fade, Byrnes 1985 downhill protection), each backing a single line."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b22a7dc417d64217e92ad7d",
+        "facebook": "6b22a7ea598dfdcebbec540f",
+        "status": "scheduled, auto-publish 08:00 PT",
+        "media_sha": "b863cf2d7ddf9a35ea781af00f8a3b8a32ecbf85"
+      }
     }
   ],
   "reels": [
