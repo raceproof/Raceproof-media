@@ -27,6 +27,8 @@ En 1938 corredores recreativos hombres de tres maratones en Japón, la temperatu
 
 La humedad cuenta. [Suriano et al. 2026](https://doi.org/10.1080/02640414.2026.2768686) revisó 33 años de clima en los maratones de Berlín, Chicago y Londres. En los tres, el punto de rocío fue bastante más bajo en las carreras con récord mundial que en los demás años. Habla de récords de élite y se leyó solo el resumen.
 
+[Meixner & Sperlich 2026](https://doi.org/10.1152/japplphysiol.90261.2026) modeló 115 ediciones de los seis World Marathon Majors (Berlín, Boston, Chicago, Londres, Nueva York y Tokio). El WBGT fue el dato del clima que mejor predijo los tiempos de élite de forma constante. El mejor rendimiento previsto llegó con un WBGT de aproximadamente 12.8 a 13.6°C, y los tiempos empeoraron a medida que la carga de calor subía por encima de ese rango. El viento a lo largo del recorrido y la lluvia también influyeron. Solo incluye a los corredores de punta de élite, usa clima modelado y se leyó del resumen.
+
 En un medio maratón caluroso y húmedo (27.2°C, WBGT de 26.0°C, 87% de humedad), [Sakamoto et al. 2026](https://doi.org/10.1249/MSS.0000000000004048) midió la temperatura central de corredores recreativos. En los 21 km, el 19% de los medidos pasó de 40°C. Correr más rápido y arrancar con la temperatura central más alta se relacionaron, cada uno, con un pico más alto. Estos corredores vivían en clima tropical, y es una sola carrera.
 
 <!-- fig:fig2-heat-risk -->

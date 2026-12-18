@@ -27,6 +27,8 @@ In 1938 male recreational runners at three Japanese marathons, race temperature 
 
 Humidity matters. [Suriano et al. 2026](https://doi.org/10.1080/02640414.2026.2768686) looked at 33 years of weather at the Berlin, Chicago and London Marathons. At all three, dew points were significantly cooler in world record races than in other years. It's about elite records, read from the abstract only.
 
+[Meixner & Sperlich 2026](https://doi.org/10.1152/japplphysiol.90261.2026) modeled 115 editions of the six World Marathon Majors (Berlin, Boston, Chicago, London, New York and Tokyo). WBGT was the most consistent weather predictor of elite times. Predicted performance was best at a WBGT of approximately 12.8 to 13.6°C, and times got slower as heat load rose above that range. Wind along the route and rain also mattered. It covers elite front-runners only, uses modeled weather and was read from the abstract.
+
 In a hot, humid half marathon (27.2°C, WBGT 26.0°C, 87% humidity), [Sakamoto et al. 2026](https://doi.org/10.1249/MSS.0000000000004048) recorded core temperature in recreational runners. In the 21 km race, 19% of those measured peaked above 40°C. Faster running and a higher starting core temperature were each linked to a higher peak. These runners lived in a tropical climate, and it's one race.
 
 <!-- fig:fig2-heat-risk -->

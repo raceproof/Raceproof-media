@@ -2,6 +2,12 @@
 
 Status: draft for Jonathan's review. Nothing publishes without his OK.
 
+## Revision Dec 18, 2026 (blog writer)
+
+Added Ravikanti et al. 2026 (site slug ravikanti-2026, https://doi.org/10.1152/japplphysiol.90517.2026), flagged in the content queue as updating this article. One sentence added to the FAQ "Is 120 g an hour better?" (EN and ES): 8 highly trained and elite female marathoners, carb oxidation 2.43 g/min at 120 g/h vs 2.02 at 90 and 1.76 at 60, moderate-to-severe gut symptoms highest at 120 g/h, no performance test. Commercial context named as in the library row: disclosures not yet seen, and Science in Sport's own website says it ran the study. Oxygen cost (1.5% and 2.1% lower) and the hour 2 drink oxidation figures left out for length. Study count now 15 (was 14). English now about 1,237 words.
+
+Not live yet: the posts table row can't be updated by the blog writer. To apply it, re-import carbs-per-hour-marathon.csv in the admin Blog tab (or paste the new sentence into faq_en and faq_es and add the DOI to study_slugs). The study is already live on /research. Before it goes in, you may want the paper's own funding and disclosures checked, as the library row asks.
+
 | Field | English | Spanish |
 |---|---|---|
 | Slug | carbs-per-hour-marathon | (same) |
