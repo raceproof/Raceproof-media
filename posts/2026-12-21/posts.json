@@ -23,7 +23,12 @@
         "No course profile chart: the race has no route.json (official GPX unreadable, per the queue notes), so the slide uses a two-bar descent comparison.",
         "Converted: 2,415 m = 7,923 ft, 17.3 km = 10.8 mi, 4,350 m = 14,272 ft, 4,057 m = 13,310 ft, 73.06 km = 45.4 mi, 24.4°C = 76°F, km 50.7 / 68.0 = mile 31.5 / 42.3, 55.5 m per km = 293 ft per mile, 1,665 m = 5,460 ft.",
         "Theme Light: the post before is Sunday's filmed Reel (photo) and 3 back is Sat's myth post (slate). Lime was the least used in the last 9, but it went to Tuesday's pro breakdown cover (Tuesday can't be Light because Wednesday's locked Reel template is Light)."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b269cebb93d5bf2fbad5c34",
+        "facebook": "6b269cf6bd21f8f7dd2648a2",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-22",
@@ -59,7 +64,12 @@
         "No affiliation line on slide 8 (banned by the brief and README), though the Pro breakdowns tab's slide 8 template still asks for one.",
         "Slide 6 uses Jiménez-Alfageme 2025 (its own post is on wait in the queue because another account covered it; here it backs one line), ADA, DC and ACSM 2016 (Knowledge base only, one line) and Iten 2026 (n = 13, low dose, lab).",
         "Theme Lime (pro breakdown cover; Tuesday can't be Light next to the Light Wednesday Reel, and Slate is already 3 of the last 9). Lime is 2 of the last 9 grid posts with Dec 14."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b269d203f69accb1cd06345",
+        "facebook": "6b269d21bd21f8f7dd265941",
+        "status": "scheduled"
+      }
     }
   ],
   "reels": [
@@ -86,7 +96,12 @@
         "Name shown as eyebrow 'RACE BREAKDOWN · IRONMAN 70.3' plus 'Alcúdia-Mallorca': the full name wrapped onto the date line at the template's 104 px size.",
         "Hydration and Heat rows left off the timeline (5 rows fit; heat is Low on the page). Taper 2 weeks per the page (coaches put 70.3 at 10 to 14 days).",
         "Converted: 576 m = 1,890 ft, 800 m = 2,625 ft, 22.5°C = 73°F (72.5), 18.0°C = 64°F, 90 km = 56 mi, 21.1 km = 13.1 mi, 1.9 km = 1.2 mi."
-      ]
+      ],
+      "buffer": {
+        "instagram": "6b269d3571b6616dbb01f2e5",
+        "facebook": "6b269d363f69accb1cd07384",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-27",
@@ -95,5 +110,6 @@
       "theme": "photo",
       "note": "Filmed by Jonathan from the Reel scripts tab (batch 3); not in Buffer. Fill the [RACE] and date brackets before filming."
     }
-  ]
+  ],
+  "media_commit": "a7e6dd3231a709ddc11fd3e6bc686abceedc40c4"
 }
