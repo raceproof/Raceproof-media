@@ -1,0 +1,99 @@
+{
+  "week": "2026-12-21",
+  "posts": [
+    {
+      "date": "2026-12-21",
+      "type": "race-breakdown",
+      "format": "single",
+      "time": "08:00",
+      "queue_id": "race-transvulcania-ultramarathon",
+      "title": "Race breakdown: Transvulcania Ultramarathon (single image)",
+      "slides": [
+        "mon-race-transvulcania-ultramarathon-1.png"
+      ],
+      "caption": "Transvulcania Ultramarathon is on May 8, 2027, and descent is the variable that decides it: from Roque de los Muchachos to the sea at Puerto de Tazacorte, the course drops about 7,923 ft (2,415 m) in 10.8 mi (17.3 km).\n\nThat drop starts at mile 31.5 (km 50.7), on legs that have already done most of the race's 14,272 ft (4,350 m) of climbing. The whole course loses 13,310 ft (4,057 m) over 45.4 mi (73.06 km), about 293 ft down every mile (56 m per km). Quads that never trained for long, steep descents are what give out on the way to the port.\n\nWhen to start, counted back from race day:\n\n✅ Climbing: the whole block, from Jan 16\n✅ Descent: from Feb 13, biggest weeks Apr 3 to 17, last big downhill session Apr 24 to 28\n✅ Gut: from Feb 13, race-level carbs by Mar 27 to Apr 10\n✅ Long sessions: the longest ones Mar 13 to Apr 10\n✅ Pacing: goal-effort work from Feb 27\n✅ Taper: the final 3 weeks, from Apr 17\n\nGeneral guidelines, not a prescription. Long runs carry the race's descent ratio: an 18.6 mi (30 km) long run has about 5,460 ft (1,665 m) of descent. Build weekly descent by 10% or less, with a lighter week after 3 rises. One peak week near the race total is for advanced or experienced athletes. New to steep downhills? Start with relaxed downhills inside your long runs, and wait before the next session if soreness lasts more than about 3 days. The ramp numbers come from coaches, not studies. The top can turn cold, wet and windy, as it did in 2025, so pack for Roque, not the beach.\n\nFull breakdown: raceproof.ai/races/transvulcania-ultramarathon (link in bio).\n\nSOURCES: Course, cutoffs and weather: Raceproof's Transvulcania race page (official ultra page totals; La Palma airport weather, typical high approximate). Windows: Raceproof adaptation windows. Descent ratio, ramp and safety: Raceproof adaptation rates (coaching sources Roche and Koop; Byrnes 1985). Long-session timing: Raceproof coach consensus (coaching practice).\n\n#raceproof #transvulcania #ultrarunning #lapalma #downhillrunning",
+      "caption_facebook": "Transvulcania Ultramarathon is on May 8, 2027, and descent is the variable that decides it: from Roque de los Muchachos to the sea at Puerto de Tazacorte, the course drops about 7,923 ft (2,415 m) in 10.8 mi (17.3 km).\n\nThat drop starts at mile 31.5 (km 50.7), on legs that have already done most of the race's 14,272 ft (4,350 m) of climbing. The whole course loses 13,310 ft (4,057 m) over 45.4 mi (73.06 km), about 293 ft down every mile (56 m per km). Quads that never trained for long, steep descents are what give out on the way to the port.\n\nWhen to start, counted back from race day:\n\n✅ Climbing: the whole block, from Jan 16\n✅ Descent: from Feb 13, biggest weeks Apr 3 to 17, last big downhill session Apr 24 to 28\n✅ Gut: from Feb 13, race-level carbs by Mar 27 to Apr 10\n✅ Long sessions: the longest ones Mar 13 to Apr 10\n✅ Pacing: goal-effort work from Feb 27\n✅ Taper: the final 3 weeks, from Apr 17\n\nGeneral guidelines, not a prescription. Long runs carry the race's descent ratio: an 18.6 mi (30 km) long run has about 5,460 ft (1,665 m) of descent. Build weekly descent by 10% or less, with a lighter week after 3 rises. One peak week near the race total is for advanced or experienced athletes. New to steep downhills? Start with relaxed downhills inside your long runs, and wait before the next session if soreness lasts more than about 3 days. The ramp numbers come from coaches, not studies. The top can turn cold, wet and windy, as it did in 2025, so pack for Roque, not the beach.\n\nSee the full breakdown:\nhttps://raceproof.ai/races/transvulcania-ultramarathon\n\nSOURCES: Course, cutoffs and weather: Raceproof's Transvulcania race page (official ultra page totals; La Palma airport weather, typical high approximate). Windows: Raceproof adaptation windows. Descent ratio, ramp and safety: Raceproof adaptation rates (coaching sources Roche and Koop; Byrnes 1985). Long-session timing: Raceproof coach consensus (coaching practice).\n\n#raceproof #transvulcania #ultrarunning #lapalma #downhillrunning",
+      "link": "https://raceproof.ai/races/transvulcania-ultramarathon",
+      "altText": [
+        "Race breakdown, Transvulcania Ultramarathon, May 8, 2027, La Palma, Canary Islands. Transvulcania drops about 7,923 ft (2,415 m) from Roque to the sea in 10.8 mi (17.3 km). Bars compare that descent, 7,923 ft (2,415 m), with the whole race's 13,310 ft (4,057 m) of descent. Mile 31.5 to 42.3 (km 50.7 to 68.0), about 14% average grade, cutoff 21:00 at the port. Distance 45.4 mi (73.06 km), typical high about 76°F (24.4°C), gain 14,272 ft (4,350 m), loss 13,310 ft (4,057 m). Full breakdown on raceproof.ai."
+      ],
+      "theme": "light",
+      "flags": [
+        "Page checked in the site database (races.published = true). Every number is from the races row and queue row; the 14% grade, km 50.7 to 68.0 and 21:00 cutoff are the page's key sections. Typical high is approximate (page says so).",
+        "No course profile chart: the race has no route.json (official GPX unreadable, per the queue notes), so the slide uses a two-bar descent comparison.",
+        "Converted: 2,415 m = 7,923 ft, 17.3 km = 10.8 mi, 4,350 m = 14,272 ft, 4,057 m = 13,310 ft, 73.06 km = 45.4 mi, 24.4°C = 76°F, km 50.7 / 68.0 = mile 31.5 / 42.3, 55.5 m per km = 293 ft per mile, 1,665 m = 5,460 ft.",
+        "Theme Light: the post before is Sunday's filmed Reel (photo) and 3 back is Sat's myth post (slate). Lime was the least used in the last 9, but it went to Tuesday's pro breakdown cover (Tuesday can't be Light because Wednesday's locked Reel template is Light)."
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "type": "pro-breakdown",
+      "format": "carousel",
+      "time": "08:00",
+      "title": "Pro breakdown: Kristian Blummenfelt, up to 8,506 kcal a day in training (Dasa et al. 2024)",
+      "slides": [
+        "tue-pro-blummenfelt-1.png",
+        "tue-pro-blummenfelt-2.png",
+        "tue-pro-blummenfelt-3.png",
+        "tue-pro-blummenfelt-4.png",
+        "tue-pro-blummenfelt-5.png",
+        "tue-pro-blummenfelt-6.png",
+        "tue-pro-blummenfelt-7.png",
+        "tue-pro-blummenfelt-8.png"
+      ],
+      "caption": "Kristian Blummenfelt burned up to 8,506 kcal a day in training.\n\nA 2024 case study measured the Olympic and IRONMAN world champion with doubly labelled water during two training periods (data from 2020 to 2022). His total energy expenditure ran 7,019 to 8,506 kcal a day. What he reported eating: 4,899 to 6,360 kcal a day. Behind it: 1,480 hours of training in 2020, 1,350 in 2021 and 1,308 in 2022, with a pyramidal intensity mix.\n\nOur take: you don't need his calories, but your long sessions still need fuel. At the 2022 Seville Marathon, runners averaged 35 g of carbs an hour and only 9.0% reached the 60 to 90 g/h guideline. Guidelines go up to 90 g/h for efforts over 2.5 to 3 hours. And in a small lab trial (13 riders), just 15 g/h on a 150-minute ride kept power at the first threshold at 189 W, against 176 W on a placebo (193 W fresh).\n\nTest it yourself: take carbs from the start of your long runs and rides, build about 10 g/h a week toward your race target, and check your pace and heart rate in the last hour. The 10 g/h steps come from coaches, not studies. Questions about weight or eating? Talk to a doctor or sports dietitian.\n\nLimits: n = 1, a world champion's training load, several times an age-grouper's. Training camps, not races. His intake was self-reported. His coach, Olav Aleksander Bu, is a co-author.\n\nHow do you fuel your longest session of the week?\n\nSave this for your next build.\n\nSOURCES: Dasa et al. 2024, Training volume and total energy expenditure of an Olympic and Ironman world champion: approaching the upper limits of human capabilities, Journal of Applied Physiology. Jiménez-Alfageme et al. 2025, Sports Medicine Open. ADA, DC and ACSM 2016, Nutrition and Athletic Performance. Iten et al. 2026, Scandinavian Journal of Medicine & Science in Sports. Raceproof coach consensus (coaching practice).\n\n#raceproof #triathlon #ironman #racefueling #endurancesports",
+      "altText": [
+        "Pro breakdown, Kristian Blummenfelt, energy. Kristian Blummenfelt burned up to 8,506 kcal a day in training. Olympic and IRONMAN world champion. Measured, not estimated. Peer-reviewed case study, n = 1: Dasa et al. 2024, Journal of Applied Physiology. His coach is a co-author.",
+        "The test: doubly labelled water, during two training periods. What: total energy spent per day. Where: training camps, not races. Data 2020 to 2022, paper published 2024. Food intake self-reported.",
+        "Finding 1, energy spent: 7,019 to 8,506 kcal a day. Bars: highest measured 8,506 kcal a day, lowest measured 7,019. n = 1.",
+        "Finding 2, what he reported eating: 4,899 to 6,360 kcal a day, against 7,019 to 8,506 kcal spent. Intake was self-reported, so read it with care.",
+        "Finding 3, the load behind it: 1,308 to 1,480 hours of training a year. 2020: 1,480 hours. 2021: 1,350. 2022: 1,308. Mostly easy, some hard: a pyramidal intensity mix.",
+        "You vs the pro, our take: you don't need his calories, but your long sessions still need fuel. Seville marathoners averaged 35 g of carbs an hour, only 9.0% reached 60 to 90. Guideline for efforts over 2.5 to 3 hours: up to 90 g an hour. 150-minute ride: power at the first threshold 189 W with 15 g of carbs an hour vs 176 W on placebo, 193 W fresh. Jiménez-Alfageme 2025, ADA, DC and ACSM 2016, Iten 2026.",
+        "Test it yourself: fuel every long session, then check the last hour. Take carbs from the start of long runs and rides, build about 10 g an hour a week toward your race target, then compare pace and heart rate late in the session. Pro numbers are not targets. Questions about weight or eating? Talk to a doctor or sports dietitian. Raceproof checks: Durability.",
+        "Sources and credits: Dasa et al. 2024, Journal of Applied Physiology. His coach, Olav Aleksander Bu, is a co-author. Training camps, not races. Self-reported intake. Jiménez-Alfageme et al. 2025, ADA, DC and ACSM 2016, Iten et al. 2026, Raceproof coach consensus. n = 1. Save this for your next build."
+      ],
+      "theme": "lime",
+      "flags": [
+        "Recent coverage not checked: the Pro breakdowns queue says to check for recent posts on Blummenfelt first, and this run can't search Instagram.",
+        "Every athlete number (8,506; 7,019 to 8,506; 4,899 to 6,360; 1,480, 1,350, 1,308 h; pyramidal) is from his Sources block. Left off: 'about 53% of the 3 years matched the measured periods' (unclear wording for a slide).",
+        "No affiliation line on slide 8 (banned by the brief and README), though the Pro breakdowns tab's slide 8 template still asks for one.",
+        "Slide 6 uses Jiménez-Alfageme 2025 (its own post is on wait in the queue because another account covered it; here it backs one line), ADA, DC and ACSM 2016 (Knowledge base only, one line) and Iten 2026 (n = 13, low dose, lab).",
+        "Theme Lime (pro breakdown cover; Tuesday can't be Light next to the Light Wednesday Reel, and Slate is already 3 of the last 9). Lime is 2 of the last 9 grid posts with Dec 14."
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "date": "2026-12-23",
+      "type": "animated",
+      "time": "08:00",
+      "queue_id": "race-ironman-70-3-alcudia-mallorca",
+      "title": "Race breakdown: IRONMAN 70.3 Alcúdia-Mallorca (Reel)",
+      "file": "wed-race-ironman-70-3-alcudia-mallorca-reel.mp4",
+      "cover": "wed-race-ironman-70-3-alcudia-mallorca-reel-cover.png",
+      "source": "wed-race-ironman-70-3-alcudia-mallorca-reel.html",
+      "cover_time_ms": 3000,
+      "caption": "IRONMAN 70.3 Alcúdia-Mallorca is on May 8, 2027, and pacing the bike matters most there: the 56 mi (90 km) ride climbs about 2,625 ft (800 m) to a high point of 1,890 ft (576 m) at Coll de sa Batalla, then drops on a technical descent. The run that follows is a flat 13.1 mi (21.1 km).\n\nOvercook the climb and the flat run pays for it. The day is mild, with a typical high near 73°F (22.5°C), and the water sits near 64°F (18.0°C), well under the 76.1°F (24.5°C) age-group wetsuit cutoff, so heat is low priority here.\n\nWhen to start, counted back from race day:\n\n✅ Bike climbing: the whole block, from Jan 16\n✅ Gut: from Feb 13, race-level carbs by Mar 27 to Apr 10\n✅ Pacing: race-power work in long rides and bricks from Feb 27\n✅ Long rides: the longest, 3 to 4.5 h, Mar 13 to Apr 10\n✅ Taper: the final 2 weeks, from Apr 24\n\nGeneral guidelines, not a prescription. Grow your longest ride about 10% at a time: keep each ride within about 10% of your longest in the past 30 days, with a lighter week after 3 rises. New to long or hilly rides? Start from the ride you can do now. Ride lengths, timing and the taper come from coaches, not studies. Practice the descent at a speed you control.\n\nFull breakdown: raceproof.ai/races/ironman-70-3-alcudia-mallorca (link in bio).\n\nSOURCES: Course, water and weather: Raceproof's IRONMAN 70.3 Alcúdia-Mallorca race page (bike climbing approximate, from the title sponsor's guide; water from secondary sources; Palma airport weather). Windows: Raceproof adaptation windows. Wetsuit cutoff, session cap and descending: Raceproof adaptation rates (Frandsen 2025). Long-ride lengths and timing, taper: Raceproof coach consensus (coaching practice).\n\n#raceproof #ironman703 #triathlon #mallorca #triathlontraining",
+      "caption_facebook": "IRONMAN 70.3 Alcúdia-Mallorca is on May 8, 2027, and pacing the bike matters most there: the 56 mi (90 km) ride climbs about 2,625 ft (800 m) to a high point of 1,890 ft (576 m) at Coll de sa Batalla, then drops on a technical descent. The run that follows is a flat 13.1 mi (21.1 km).\n\nOvercook the climb and the flat run pays for it. The day is mild, with a typical high near 73°F (22.5°C), and the water sits near 64°F (18.0°C), well under the 76.1°F (24.5°C) age-group wetsuit cutoff, so heat is low priority here.\n\nWhen to start, counted back from race day:\n\n✅ Bike climbing: the whole block, from Jan 16\n✅ Gut: from Feb 13, race-level carbs by Mar 27 to Apr 10\n✅ Pacing: race-power work in long rides and bricks from Feb 27\n✅ Long rides: the longest, 3 to 4.5 h, Mar 13 to Apr 10\n✅ Taper: the final 2 weeks, from Apr 24\n\nGeneral guidelines, not a prescription. Grow your longest ride about 10% at a time: keep each ride within about 10% of your longest in the past 30 days, with a lighter week after 3 rises. New to long or hilly rides? Start from the ride you can do now. Ride lengths, timing and the taper come from coaches, not studies. Practice the descent at a speed you control.\n\nSee the full breakdown:\nhttps://raceproof.ai/races/ironman-70-3-alcudia-mallorca\n\nSOURCES: Course, water and weather: Raceproof's IRONMAN 70.3 Alcúdia-Mallorca race page (bike climbing approximate, from the title sponsor's guide; water from secondary sources; Palma airport weather). Windows: Raceproof adaptation windows. Wetsuit cutoff, session cap and descending: Raceproof adaptation rates (Frandsen 2025). Long-ride lengths and timing, taper: Raceproof coach consensus (coaching practice).\n\n#raceproof #ironman703 #triathlon #mallorca #triathlontraining",
+      "link": "https://raceproof.ai/races/ironman-70-3-alcudia-mallorca",
+      "altText": "Animated race breakdown of IRONMAN 70.3 Alcúdia-Mallorca, May 8, 2027, Mallorca, Spain: 70.3 mi (113.1 km), typical high 73°F (22.5°C), about 2,625 ft (800 m) of bike climbing, water 64°F (18.0°C). The bike climbs to 1,890 ft (576 m); the run that follows is flat. When to start: bike climbing all block from Jan 16, gut from Feb 13, pacing with race-power work from Feb 27, longest sessions Mar 13 to Apr 10, taper from Apr 24. Key pillar pacing: the three legs to scale, swim 1.2 mi (1.9 km), bike 56 mi (90 km), run 13.1 mi (21.1 km). Build it: grow the longest ride about 10% a week, an example from 135 to 235 minutes, toward the 70.3 guide of 3 to 4.5 hours. Ends on the Raceproof end card.",
+      "theme": "light",
+      "audio": "Steady, building instrumental around 100 to 110 bpm that lifts at the bike scene; swap in trending audio in the Instagram app if you want it.",
+      "flags": [
+        "Page checked in the site database (races.published = true). Numbers from the races row and queue row; bike climbing is approximate (title sponsor figure) and water temperature is from secondary sources, both said in the caption.",
+        "TEMPLATE VARIANT for review: no races/ironman-70-3-alcudia-mallorca/route.json and no profile on the page, so scene C of the locked race-breakdown template can't draw a course profile. This Reel adds a 'legs' fallback in scene C (swim, bike, run bars to scale, key leg in the pillar colour). Everything else is the locked template with only DATA changed. templates/reels/race-breakdown.html itself is unchanged.",
+        "Key pillar Pacing (the only High on the page). The Adaptation rates tab has no numeric ramp for bike pacing, so scene D uses the long-ride build (70.3 guide 3 to 4.5 h from the Coach consensus, plus the 10% session cap from Frandsen 2025); the example starting point (2 h 15 min) is illustrative.",
+        "Name shown as eyebrow 'RACE BREAKDOWN · IRONMAN 70.3' plus 'Alcúdia-Mallorca': the full name wrapped onto the date line at the template's 104 px size.",
+        "Hydration and Heat rows left off the timeline (5 rows fit; heat is Low on the page). Taper 2 weeks per the page (coaches put 70.3 at 10 to 14 days).",
+        "Converted: 576 m = 1,890 ft, 800 m = 2,625 ft, 22.5°C = 73°F (72.5), 18.0°C = 64°F, 90 km = 56 mi, 21.1 km = 13.1 mi, 1.9 km = 1.2 mi."
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "type": "filmed",
+      "title": "11. My 2027 A race, counted back 16 weeks",
+      "theme": "photo",
+      "note": "Filmed by Jonathan from the Reel scripts tab (batch 3); not in Buffer. Fill the [RACE] and date brackets before filming."
+    }
+  ]
+}
