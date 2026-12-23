@@ -6,7 +6,7 @@ Status: Draft for Jonathan's review. Nothing publishes without his OK.
 
 Added Meixner & Sperlich 2026 (site slug meixner-sperlich-2026, https://doi.org/10.1152/japplphysiol.90261.2026), flagged in the content queue as updating this article. One paragraph in "Is it only temperature, or humidity too?" (EN and ES): 115 editions of the six World Marathon Majors, WBGT the most consistent weather predictor of elite times, predicted performance best at a WBGT of approximately 12.8 to 13.6°C and slower as heat load rose above that range, wind and rain also mattered; elite front-runners only, modeled weather, abstract only. The library row notes the optimum was corrected after acceptance (earlier 13.3 to 13.7°C); the article uses the corrected 12.8 to 13.6°C from the row. Study count now 12 (was 11). English now about 1,274 words (over 1,200 by about 70).
 
-Not live yet: the posts table row can't be updated by the blog writer. To apply it, re-import how-much-heat-slows-marathon.csv in the admin Blog tab (or paste the new paragraph into body_en and body_es and add the DOI to study_slugs). The study is already live on /research.
+Live since Dec 23, 2026: Jonathan approved, and the blog writer updated the posts row directly (only the changed fields; the live text now matches the CSV exactly, studies found all of all).
 
 | Field | English | Spanish |
 |---|---|---|
