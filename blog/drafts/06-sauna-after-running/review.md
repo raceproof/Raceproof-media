@@ -2,6 +2,13 @@
 
 Status: Draft for Jonathan's review. Nothing publishes without his OK.
 
+
+## Revision Dec 25, 2026 (blog writer)
+
+Added Rousse et al. 2026 (site slug rousse-2026, https://doi.org/10.1080/02640414.2026.2773926), flagged in the content queue (updates_article) by the Dec 25 research scan. New section before "How long do the gains last?" (EN and ES): 9 endurance-trained athletes, 45 min hard cycling, then 90 min at 40°C and 50% humidity, 120 min at 28°C or whole-body cryotherapy; three 5-min time trials 2 h after recovery began; power stayed close to pre-ride level after heat (4.9 W higher) and fell 17.4 W after cryotherapy. Limits stated: same-day efforts only, 90 min in a 40°C room is longer than a typical sauna, abstract only, disclosures not seen. Blood lactate change left out to keep it short. Study count now 9 (was 8), all 9 live in the studies table. English now about 1,320 words (over 1,200).
+
+Not live yet: the live posts row still matches the Nov 17 CSV (checked by md5 on Dec 25). The blog writer never updates existing posts rows, so Jonathan re-imports sauna-after-running.csv (or pastes body_en, body_es and study_slugs) in the admin Blog tab. Only body_en, body_es and study_slugs changed.
+
 | Field | English | Spanish |
 |---|---|---|
 | Slug | sauna-after-running | (same) |

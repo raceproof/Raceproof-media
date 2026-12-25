@@ -31,6 +31,10 @@ Hot baths did in one trial, and only in the heat. In a randomized controlled tri
 
 Passive heat is an add-on to heat training, not a replacement. The expert consensus, [Racinais et al. 2015](https://doi.org/10.1136/bjsports-2015-094915), says acclimatisation should come from repeated exercise in the heat over 1 to 2 weeks. In a 7-session block of running at 40°C, 10 women and 8 men adapted the same way ([Keefe et al. 2026](https://doi.org/10.1152/japplphysiol.90119.2026)). Our article on [how long heat acclimation takes](https://raceproof.ai/blog/heat-acclimation-how-long) covers that block.
 
+## Does heat right after training hurt your next effort?
+
+Not within a few hours, in one small lab study. In [Rousse et al. 2026](https://doi.org/10.1080/02640414.2026.2773926), 9 endurance-trained athletes cycled hard for 45 minutes, then recovered three ways: 90 minutes sitting at 40°C (104°F) and 50% humidity, 120 minutes at 28°C (82°F), or whole-body cryotherapy. Two hours after recovery began, they did three 5-minute time trials. After the heat, average power stayed close to its level before the hard ride (4.9 W higher). After cryotherapy it fell by 17.4 W. It tested same-day efforts, not next-day recovery or a race, and 90 minutes in a 40°C room is longer than a typical sauna. Read from the abstract; disclosures not yet seen.
+
 ## How long do the gains last?
 
 Nobody tested it for sauna. Scoon's runners were tested 1 to 2 days after the block. For heat adaptations in general, a meta-analysis, [Daanen et al. 2018](https://doi.org/10.1007/s40279-017-0808-x), found about 2.5% of the adaptations are lost for every day without heat, mostly in lab studies. So time it for the final weeks and keep some heat going.

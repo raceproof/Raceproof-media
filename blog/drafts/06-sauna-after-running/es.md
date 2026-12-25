@@ -31,6 +31,10 @@ Los baños calientes sí, en un ensayo, y solo con calor. En un ensayo controlad
 
 El calor pasivo se suma al entrenamiento con calor, no lo reemplaza. El consenso de expertos, [Racinais et al. 2015](https://doi.org/10.1136/bjsports-2015-094915), dice que la aclimatación debe venir de ejercicio repetido con calor durante 1 a 2 semanas. En un bloque de 7 sesiones corriendo a 40°C, 10 mujeres y 8 hombres se adaptaron igual ([Keefe et al. 2026](https://doi.org/10.1152/japplphysiol.90119.2026)). Nuestro artículo sobre [cuánto tarda la aclimatación al calor](https://raceproof.ai/blog/heat-acclimation-how-long) explica ese bloque.
 
+## ¿El calor justo después de entrenar afecta tu siguiente esfuerzo?
+
+No en las horas siguientes, según un estudio pequeño de laboratorio. En [Rousse et al. 2026](https://doi.org/10.1080/02640414.2026.2773926), 9 atletas entrenados en resistencia pedalearon fuerte durante 45 minutos y luego se recuperaron de tres maneras: 90 minutos sentados a 40°C (104°F) y 50% de humedad, 120 minutos a 28°C (82°F) o crioterapia de cuerpo entero. Dos horas después de empezar la recuperación hicieron tres contrarrelojes de 5 minutos. Después del calor, la potencia promedio se mantuvo cerca de su nivel previo al esfuerzo duro (4.9 W más). Después de la crioterapia bajó 17.4 W. Midió esfuerzos del mismo día, no la recuperación al día siguiente ni una carrera, y 90 minutos en una sala a 40°C es más que una sesión típica de sauna. Se leyó del resumen; todavía no vimos las declaraciones de conflictos de interés.
+
 ## ¿Cuánto duran las mejoras?
 
 Nadie lo midió con sauna. Los corredores de Scoon hicieron la prueba 1 a 2 días después del bloque. Para las adaptaciones al calor en general, un metaanálisis, [Daanen et al. 2018](https://doi.org/10.1007/s40279-017-0808-x), encontró que se pierde cerca del 2.5% de las adaptaciones por cada día sin calor, casi todo en estudios de laboratorio. Por eso conviene hacerlo en las últimas semanas y mantener algo de calor.
