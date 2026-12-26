@@ -16,7 +16,13 @@
    "link": "https://raceproof.ai/races/hoag-oc-marathon",
    "altText": "Race breakdown on a lime background: the Hoag OC Marathon, May 2, 2027, drops 259 ft (79 m) to sea level in the first 6.8 mi (10.9 km). An elevation profile highlights the early descent in the Pacing color, then shows a nearly flat second half of 16 to 69 ft (5 to 21 m). Key numbers: 26.2 mi (42.195 km), typical high 66°F (19.0°C), gain 492 ft (150 m), loss 600 ft (183 m). Full breakdown on raceproof.ai.",
    "theme": "lime",
-   "flags": []
+   "flags": [],
+   "buffer": {
+    "instagram": "6b2fd90f20526577bbd5eeac",
+    "facebook": "6b2fd91db240e18b87fd5014",
+    "status": "scheduled, auto-publish 08:00 PT",
+    "media_sha": "4561dad6b2edd20e9d4d49b159fd02496750b50f"
+   }
   },
   {
    "date": "2026-12-29",
@@ -42,7 +48,13 @@
     "Slide 6: Pick the race. We count back from race day. Raceproof schedules each adaptation in its own window and checks your training against it. Keep your coach. Keep your plan. Beta open now. Save this for your next build."
    ],
    "theme": "slate",
-   "flags": []
+   "flags": [],
+   "buffer": {
+    "instagram": "6b2fd9339150bd720abb385d",
+    "facebook": "6b2fd9499150bd720abb4696",
+    "status": "scheduled, auto-publish 08:00 PT",
+    "media_sha": "4561dad6b2edd20e9d4d49b159fd02496750b50f"
+   }
   }
  ],
  "reels": [
@@ -70,7 +82,13 @@
    "flags": [
     "Course profile simplified: no route file or elevation profile for UTA, and the official course page could not be fetched; scene C shows the official checkpoint sections labeled Simplified (sections variant of the legs chart, new code for review)",
     "Standard end card still says Join the Waitlist"
-   ]
+   ],
+   "buffer": {
+    "instagram": "6b2fd95f9150bd720abb5aac",
+    "facebook": "6b2fd9603b7750b7ea09b7a8",
+    "status": "scheduled, auto-publish 08:00 PT",
+    "media_sha": "4561dad6b2edd20e9d4d49b159fd02496750b50f"
+   }
   }
  ]
 }
