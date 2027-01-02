@@ -18,7 +18,12 @@
     "Race breakdown, IRONMAN 70.3 Oceanside, April 3, 2027. The steepest bike pitch climbs about 194 ft (59 m) in under a third of a mile (0.5 km). Card: hold back on the bike climbs, Pacing. Bike profile from the start to mile 56 with the steep pitch near mile 30 highlighted and the high point near mile 37. Then the longest climb, 548 ft (167 m) up to mile 37 (km 60). Distance 70.3 mi (113.1 km), typical high 69°F (20.6°C), gain 2,995 ft (913 m), water 61°F (16.1°C). Full breakdown on raceproof.ai."
    ],
    "theme": "slate",
-   "flags": []
+   "flags": [],
+   "buffer": {
+    "instagram": "6b39135d5871fb99d50de128",
+    "facebook": "6b3913796f411e80c71e8a5d",
+    "status": "scheduled"
+   }
   },
   {
    "date": "2027-01-05",
@@ -46,7 +51,12 @@
     "Sources and credits: Jones 2006, The physiology of the world record holder for the women's marathon, International Journal of Sports Science and Coaching. Zanini 2026 and 2025, Llanos-Lagos 2024, Roche 2017. n = 1, lab tests, not races. Save this for your next build."
    ],
    "theme": "lime",
-   "flags": []
+   "flags": [],
+   "buffer": {
+    "instagram": "6b3913945491fab350c7ee6a",
+    "facebook": "6b3913aa5491fab350c7ffd3",
+    "status": "scheduled"
+   }
   }
  ],
  "reels": [
@@ -72,7 +82,12 @@
    },
    "flags": [
     "Profile axes show feet and miles via a new optional key.imperial switch in this copy of the locked template (the locked template labels the axes in m and km only); review before it goes into templates/reels/race-breakdown.html"
-   ]
+   ],
+   "buffer": {
+    "instagram": "6b3913c157624d7ef7627da3",
+    "facebook": "6b3913c27dc5efb273de6c1a",
+    "status": "scheduled"
+   }
   },
   {
    "date": "2027-01-10",
@@ -81,5 +96,6 @@
    "theme": "photo",
    "note": "Filmed by Jonathan from the Reel scripts tab, posted from the Instagram app; not in Buffer"
   }
- ]
+ ],
+ "media_sha": "c8875ed2bde104c721d6c2d089f354558b594364"
 }
